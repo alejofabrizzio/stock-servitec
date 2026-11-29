@@ -371,7 +371,13 @@
       background:linear-gradient(to top,rgba(10,10,11,.88),rgba(10,10,11,0));}
   .galdep figcaption span{display:block;font-weight:400;font-size:13.5px;
       color:var(--txt2);margin-top:2px;}
-  @media(max-width:640px){.galdep{grid-template-columns:1fr;gap:10px;}}
+  /* la ultima va ancha, asi la grilla cierra pareja */
+  .galdep figure:last-child{grid-column:1/-1;}
+  .galdep figure:last-child img{aspect-ratio:1800/760;}
+  @media(max-width:640px){
+    .galdep{grid-template-columns:1fr;gap:10px;}
+    .galdep figure:last-child img{aspect-ratio:3/2;}
+  }
 
   /* ---- banda ancha con foto, para la pagina de marcas ---- */
   .banda{position:relative;margin:46px 0 0;border-radius:var(--radio);overflow:hidden;}
