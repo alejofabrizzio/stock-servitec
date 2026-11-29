@@ -20,12 +20,12 @@
 <meta property="og:url" content="https://servitecmg.com.ar/">
 <meta property="og:title" content="Herramientas por mayor · Servitec MG SRL, mayorista en Morón">
 <meta property="og:description" content="Mayorista de herramientas en Morón. Distribuidor oficial Lüsqtoff, Omaha, Gamma, WADFOW, EMTOP y KLD. Lista mayorista y envíos a todo el país.">
-<meta property="og:image" content="https://servitecmg.com.ar/img/frente-wide.jpg">
-<meta property="og:image:alt" content="Frente de Servitec MG SRL en Don Bosco 2041, Morón">
+<meta property="og:image" content="https://servitecmg.com.ar/img/flota-local.jpg">
+<meta property="og:image:alt" content="Flota de reparto de Servitec MG SRL frente al local de Morón">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Herramientas por mayor · Servitec MG SRL">
 <meta name="twitter:description" content="Mayorista de herramientas en Morón. Lista mayorista y envíos a todo el país.">
-<meta name="twitter:image" content="https://servitecmg.com.ar/img/frente-wide.jpg">
+<meta name="twitter:image" content="https://servitecmg.com.ar/img/flota-local.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +42,7 @@
       "alternateName": ["Servitec Herramientas","Servitec MG"],
       "description": "Mayorista de herramientas en Morón, provincia de Buenos Aires. Venta de herramientas por mayor a ferreterías, corralones, talleres y obras: eléctricas, a batería, manuales, soldadura, jardín, construcción, taller, medición y seguridad.",
       "url": "https://servitecmg.com.ar/",
-      "image": "https://servitecmg.com.ar/img/frente-wide.jpg",
+      "image": "https://servitecmg.com.ar/img/flota-local.jpg",
       "logo": "https://servitecmg.com.ar/img/logo.png",
       "telephone": "+54-11-4707-0026",
       "email": "ventas@servitecmg.com.ar",
@@ -213,9 +213,14 @@
                 animation:zoomlento 22s var(--ease) forwards;}
   @keyframes zoomlento{to{transform:scale(1);}}
   .hero .bg::after{content:"";position:absolute;inset:0;
-     background:linear-gradient(180deg,rgba(10,10,11,.88) 0%,rgba(10,10,11,.42) 32%,
-                rgba(10,10,11,.80) 72%,var(--neg) 100%);}
+     background:linear-gradient(180deg,rgba(10,10,11,.9) 0%,rgba(10,10,11,.44) 30%,
+                rgba(10,10,11,.84) 70%,var(--neg) 100%),
+                linear-gradient(100deg,rgba(10,10,11,.6) 0%,rgba(10,10,11,.18) 55%,
+                rgba(10,10,11,0) 100%);}
   .hero .in{position:relative;z-index:2;width:100%;}
+  /* sobre la foto, el texto chico necesita mas contraste que sobre el fondo negro */
+  .hero .eyebrow{color:#d4d6db;text-shadow:0 1px 10px rgba(0,0,0,.6);}
+  .hero .display,.hero .lead{text-shadow:0 2px 24px rgba(0,0,0,.55);}
   .hero .display{max-width:16ch;margin:22px 0 0;}
   .hero .lead{margin-top:26px;}
   .hero .accs{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;}
@@ -451,7 +456,7 @@
 <!-- ======================= HERO ======================= -->
 <header class="hero" id="top">
   <div class="bg">
-    <img src="img/frente-wide.jpg" alt="Frente y camioneta de Servitec MG SRL en Don Bosco 2041, Morón" fetchpriority="high">
+    <img src="img/flota-local.jpg" alt="Flota de reparto de Servitec MG SRL frente al local de Don Bosco 2041, Morón" fetchpriority="high">
   </div>
   <div class="wrap in">
     <p class="eyebrow">Mayorista de herramientas · Morón, Buenos Aires</p>
@@ -674,7 +679,7 @@
   <div class="wrap">
     <div class="duo inv">
       <div class="media rv">
-        <img src="img/flota-wide.jpg" alt="Camioneta de reparto de Servitec MG SRL en Morón" loading="lazy">
+        <img src="img/frente.jpg" alt="Frente de Servitec MG SRL en Don Bosco 2041, Morón" loading="lazy">
       </div>
       <div class="texto rv">
         <p class="eyebrow">Catálogo online</p>
