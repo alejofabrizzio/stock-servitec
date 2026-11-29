@@ -358,6 +358,37 @@
   .wa svg{width:29px;height:29px;fill:currentColor;}
 
   /* en monitores grandes el contenido respira un poco mas */
+
+  /* ---- fotos del deposito, la galeria de Por dentro ---- */
+  .galdep{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px;}
+  .galdep figure{position:relative;margin:0;border-radius:var(--radio);
+                 overflow:hidden;background:var(--neg3);}
+  .galdep img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;
+              transition:transform .7s var(--ease);}
+  .galdep figure:hover img{transform:scale(1.04);}
+  .galdep figcaption{position:absolute;inset:auto 0 0 0;padding:46px 18px 16px;
+      font-size:15px;font-weight:600;letter-spacing:.2px;color:#fff;
+      background:linear-gradient(to top,rgba(10,10,11,.88),rgba(10,10,11,0));}
+  .galdep figcaption span{display:block;font-weight:400;font-size:13.5px;
+      color:var(--txt2);margin-top:2px;}
+  @media(max-width:640px){.galdep{grid-template-columns:1fr;gap:10px;}}
+
+  /* ---- banda ancha con foto, para la pagina de marcas ---- */
+  .banda{position:relative;margin:46px 0 0;border-radius:var(--radio);overflow:hidden;}
+  .banda img{width:100%;height:auto;aspect-ratio:1800/760;object-fit:cover;}
+  .banda .txt{position:absolute;inset:auto 0 0 0;padding:64px 26px 24px;
+      background:linear-gradient(to top,rgba(10,10,11,.9),rgba(10,10,11,0));}
+  .banda .txt b{display:block;font-size:22px;font-weight:700;}
+  .banda .txt span{color:var(--txt2);font-size:15px;}
+  @media(max-width:640px){
+    /* en el celular el texto no tapa la foto: va debajo */
+    .banda{overflow:visible;}
+    .banda img{aspect-ratio:4/3;border-radius:var(--radio);}
+    .banda .txt{position:static;padding:14px 2px 0;background:none;}
+    .banda .txt b{font-size:18px;margin-bottom:2px;}
+    .banda .txt span{font-size:14px;line-height:1.5;}
+  }
+
   @media(min-width:1600px){
     :root{--ancho:1440px;}
   }
