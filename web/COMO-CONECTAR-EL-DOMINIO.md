@@ -45,3 +45,35 @@ Donweb) y `www` como CNAME a la raiz. Esos dos son los que se reemplazan.
    `ns4.hostmar.com` por los de Vercel (`ns1.vercel-dns.com` y
    `ns2.vercel-dns.com`), y despues recrear en Vercel toda la tabla de
    arriba, el correo incluido. Tarda unas horas en propagar.
+
+## Zona DNS completa de servitecmg.com.ar (relevada el 29/11/2026)
+
+Si se mueve el DNS a Vercel hay que recrear TODO esto, o se cae el correo.
+
+| Tipo  | Nombre            | Valor |
+|-------|-------------------|-------|
+| A     | @                 | **216.198.79.1** (nuevo: la web) |
+| CNAME | www               | **7a3abd53192eb013.vercel-dns-017.com.** (nuevo: la web) |
+| A     | mail              | 200.58.112.30 |
+| A     | mx1               | 200.58.122.206 |
+| A     | ftp               | 200.58.112.30 |
+| CNAME | autodiscover      | servitecmg.com.ar. |
+| CNAME | autoconfig        | servitecmg.com.ar. |
+| MX    | @ (prio 0)        | mail.servitecmg.com.ar |
+| MX    | @ (prio 20)       | mx1.servitecmg.com.ar |
+| TXT   | @                 | v=spf1 include:comp.hostmar.com -all |
+| TXT   | _dmarc            | v=DMARC1; p=none |
+| TXT   | mail._domainkey   | v=DKIM1; g=*; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCktaGkaK1DbMW1KVkb4XR2WOhQS5B+k7EHU1dOVT80Erhl77VqHMTW1EfMoin1FOSicLFt/q08GxqbPW76nClEkUoYetveRM7/uTKlfseDR2nkXwleqVmrhWJ71DuBU3KlojOFJLq6onraE6+mhBqbdMqX6yZ4WFkvmfIvIzGpxQIDAQAB |
+
+Hoy la zona la sirven `ns3.hostmar.com` y `ns4.hostmar.com` (Donweb).
+
+## Por que no se puede editar desde la cuenta de Alejo
+
+Verificado el 29/11/2026 entrando al panel: la cuenta de Donweb de
+fabrizzioalejoo@gmail.com **no tiene ningun servicio contratado**. El
+dashboard ofrece comprar hosting; Dominios ofrece comprar el dominio;
+Web Hosting ofrece planes. El correo y la zona DNS estan bajo otra
+cuenta, la de quien contrato el correo.
+
+Por eso quedan dos caminos: conseguir el acceso a esa cuenta, o mover la
+delegacion desde NIC.ar (ahi el dominio si esta a nombre de la SRL).
