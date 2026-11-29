@@ -3,8 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SERVITEC · Stock</title>
+<title>Herramientas en Morón · Servitec MG SRL — Distribuidora mayorista</title>
+<meta name="description" content="Distribuidora de herramientas en Morón, Buenos Aires. Herramientas eléctricas, a batería y manuales, soldadura, jardín, construcción y taller: Lüsqtoff, Gamma, Omaha, WADFOW, EMTOP, KLD y CAT. Catálogo con precio de lista y envíos a todo el país.">
+<link rel="canonical" href="https://servitecmg.com.ar/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Servitec MG SRL">
+<meta name="geo.region" content="AR-B">
+<meta name="geo.placename" content="Morón, Buenos Aires">
+<meta name="theme-color" content="#0e0e0e">
 <link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+
+<!-- Open Graph: lo que se ve cuando se comparte el link por WhatsApp o Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Servitec MG SRL">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://servitecmg.com.ar/">
+<meta property="og:title" content="Herramientas en Morón · Servitec MG SRL">
+<meta property="og:description" content="Distribuidora de herramientas en Morón: eléctricas, a batería, manuales, soldadura, jardín y construcción. Lüsqtoff, Gamma, Omaha, WADFOW, EMTOP y KLD, con envíos a todo el país.">
+<meta property="og:image" content="https://servitecmg.com.ar/logo-full.jpg">
+<meta property="og:image:alt" content="Servitec MG SRL · Distribuidor de herramientas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Herramientas en Morón · Servitec MG SRL">
+<meta name="twitter:description" content="Distribuidora de herramientas en Morón: eléctricas, a batería, manuales, soldadura, jardín y construcción. Envíos a todo el país.">
+<meta name="twitter:image" content="https://servitecmg.com.ar/logo-full.jpg">
+
+<!-- Datos estructurados: es lo que Google usa para la ficha del negocio -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["HardwareStore","LocalBusiness"],
+      "@id": "https://servitecmg.com.ar/#negocio",
+      "name": "Servitec MG SRL",
+      "alternateName": "Servitec Herramientas",
+      "description": "Distribuidora mayorista y minorista de herramientas en Morón, provincia de Buenos Aires. Herramientas eléctricas, a batería y manuales, soldadura, jardín, construcción, taller, medición y seguridad.",
+      "url": "https://servitecmg.com.ar/",
+      "image": "https://servitecmg.com.ar/logo-full.jpg",
+      "logo": "https://servitecmg.com.ar/logo.png",
+      "telephone": "+54-11-4707-0026",
+      "email": "ventas@servitecmg.com.ar",
+      "priceRange": "$$",
+      "currenciesAccepted": "ARS",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Don Bosco 2041",
+        "addressLocality": "Morón",
+        "addressRegion": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "Argentina" },
+        { "@type": "City", "name": "Morón" },
+        { "@type": "AdministrativeArea", "name": "Zona Oeste del Gran Buenos Aires" }
+      ],
+      "sameAs": [
+        "https://instagram.com/servitec_mg",
+        "https://wa.me/5491123174912"
+      ],
+      "brand": [
+        { "@type": "Brand", "name": "Lüsqtoff" },
+        { "@type": "Brand", "name": "Gamma" },
+        { "@type": "Brand", "name": "Omaha" },
+        { "@type": "Brand", "name": "WADFOW" },
+        { "@type": "Brand", "name": "EMTOP" },
+        { "@type": "Brand", "name": "KLD" },
+        { "@type": "Brand", "name": "CAT" },
+        { "@type": "Brand", "name": "Konan" },
+        { "@type": "Brand", "name": "Sideral" }
+      ],
+      "makesOffer": {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Venta y distribución de herramientas con envío a todo el país"
+        }
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://servitecmg.com.ar/#sitio",
+      "url": "https://servitecmg.com.ar/",
+      "name": "Servitec MG SRL · Herramientas",
+      "inLanguage": "es-AR",
+      "publisher": { "@id": "https://servitecmg.com.ar/#negocio" }
+    }
+  ]
+}
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
   :root{
@@ -372,6 +459,19 @@
   .pie a:hover{border-color:var(--accent);color:var(--accent);}
   .pie a svg{width:20px;height:20px;flex:0 0 auto;}
   .pie .envios{display:inline-flex;margin:16px auto 0;text-align:left;}
+  /* Bloque de texto del pie: es lo que Google lee para ubicarnos en las busquedas */
+  .quienes{max-width:860px;margin:26px auto 0;padding-top:22px;border-top:1px solid var(--border);
+           text-align:left;color:var(--muted);font-size:13.5px;line-height:1.65;}
+  .quienes h2{font-size:15px;color:var(--text);margin:0 0 8px;text-transform:none;letter-spacing:0;}
+  .quienes h3{font-size:13.5px;color:var(--text);margin:18px 0 6px;}
+  .quienes p{margin:0 0 10px;}
+  .quienes ul{margin:0;padding-left:18px;}
+  .quienes li{margin-bottom:4px;}
+  .quienes .datos{margin-top:18px;padding-top:14px;border-top:1px solid var(--border);font-size:13px;}
+  .quienes .datos a{display:inline;border:0;padding:0;color:var(--accent);text-decoration:none;font-weight:700;}
+  .quienes .datos a:hover{text-decoration:underline;}
+  .quienes b{color:var(--text);}
+  @media(max-width:560px){ .quienes{font-size:13px;} }
   .pie .envios b{color:var(--accent);}
 
   /* Pedido: boton por producto, barra flotante y panel */
@@ -758,6 +858,49 @@
         <span class="t2">Seguros ✅</span>
       </span>
     </div>
+    <section class="quienes">
+      <h2>Servitec MG SRL · distribuidora de herramientas en Morón</h2>
+      <p>Somos una <b>distribuidora de herramientas</b> con depósito propio en <b>Morón, zona oeste
+      del Gran Buenos Aires</b>. Vendemos a ferreterías, corralones, talleres, obras y al público,
+      con <b>precio de lista</b> y <b>envíos a todo el país</b>. En este catálogo está lo que tenemos
+      disponible, actualizado todas las semanas.</p>
+
+      <h3>Qué vendemos</h3>
+      <ul>
+        <li><b>Herramientas eléctricas y a batería:</b> taladros, atornilladores, rotomartillos,
+        amoladoras, sierras, caladoras, lijadoras y pulidoras.</li>
+        <li><b>Soldadura:</b> soldadoras inverter, MIG, TIG y MMA, electrodos, alambre y caretas.</li>
+        <li><b>Jardín y exterior:</b> cortadoras de césped, bordeadoras, motosierras, desmalezadoras,
+        sopladoras, pulverizadoras y tijeras de poda.</li>
+        <li><b>Construcción:</b> demoledores, hormigoneras, vibradores de hormigón, cortadoras de
+        cerámica, compactadoras y andamios.</li>
+        <li><b>Taller y máquinas de banco:</b> compresores, llaves de impacto, criques y gatos
+        hidráulicos, morsas, esmeriles y bancos de trabajo.</li>
+        <li><b>Hidrolavadoras, aspiradoras, bombas de agua y generadores.</b></li>
+        <li><b>Herramientas manuales:</b> llaves, juegos de tubos, alicates, pinzas, martillos y
+        destornilladores.</li>
+        <li><b>Medición y nivelación, iluminación y electricidad, seguridad y protección,
+        escaleras, accesorios y consumibles.</b></li>
+      </ul>
+
+      <h3>Marcas que distribuimos</h3>
+      <p><b>Lüsqtoff</b> (incluida la línea Black Series e Iron Volt 18 V), <b>Gamma</b>,
+      <b>Omaha</b>, <b>WADFOW</b>, <b>EMTOP</b>, <b>KLD</b>, <b>CAT</b>, <b>Konan</b>,
+      <b>Sideral</b> y <b>Orebro</b>.</p>
+
+      <h3>Dónde estamos</h3>
+      <p>Don Bosco 2041, Morón, provincia de Buenos Aires. Atendemos Morón, Castelar, Haedo,
+      Ituzaingó, Ramos Mejía, El Palomar, Hurlingham, Merlo, San Justo y toda la zona oeste,
+      y despachamos al interior del país por transporte.</p>
+
+      <p class="datos">
+        <b>Teléfono:</b> <a href="tel:+541147070026">4707-0026</a> ·
+        <b>WhatsApp:</b> <a href="https://wa.me/5491123174912" rel="noopener">11 2317-4912</a> ·
+        <b>Mail:</b> <a href="mailto:ventas@servitecmg.com.ar">ventas@servitecmg.com.ar</a> ·
+        <b>Instagram:</b> <a href="https://instagram.com/servitec_mg" rel="noopener">@servitec_mg</a>
+      </p>
+    </section>
+
     <button class="admin-btn" id="adminToggle">Admin</button>
   </footer>
 </div>

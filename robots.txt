@@ -1,0 +1,7 @@
+# Servitec MG SRL · https://servitecmg.com.ar
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /herramientas/
+
+Sitemap: https://servitecmg.com.ar/sitemap.xml
