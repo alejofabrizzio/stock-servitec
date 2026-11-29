@@ -77,3 +77,18 @@ cuenta, la de quien contrato el correo.
 
 Por eso quedan dos caminos: conseguir el acceso a esa cuenta, o mover la
 delegacion desde NIC.ar (ahi el dominio si esta a nombre de la SRL).
+
+## Estado al 29/11/2026, 18:25
+
+**Hecho:** la zona entera ya esta cargada en Vercel (cuenta alejo23,
+dominio servitecmg.com.ar). Verificado en el panel: mail, mx1, ftp,
+autodiscover, autoconfig, los dos MX, el SPF, el DMARC y el DKIM. La web
+(@ y *) la resuelve Vercel sola con sus ALIAS.
+
+**Falta:** cambiar la delegacion en NIC.ar, de
+`ns3.hostmar.com` / `ns4.hostmar.com` a
+`ns1.vercel-dns.com` / `ns2.vercel-dns.com`.
+Ese paso pide clave fiscal, asi que lo hace Alejo.
+
+Como la zona ya esta completa del otro lado, el correo no deberia cortarse:
+al propagar, los MX siguen apuntando a los mismos servidores de hostmar.
