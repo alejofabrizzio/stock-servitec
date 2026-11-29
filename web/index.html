@@ -287,13 +287,14 @@
   .duo .texto .lead{margin-bottom:26px;}
   .duo .accs{display:flex;flex-wrap:wrap;gap:12px;}
 
-  /* ficha de datos: cuadricula tipo planilla */
-  .datos{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--linea);
-         border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;margin:28px 0;}
-  .datos div{background:var(--neg);padding:20px 22px;}
-  .datos b{display:block;font-size:24px;font-weight:700;letter-spacing:-.03em;}
-  .datos span{display:block;font-size:10.5px;color:var(--txt3);margin-top:4px;
-              font-stretch:75%;text-transform:uppercase;letter-spacing:.15em;font-weight:600;}
+  /* lista de lo que incluye trabajar con nosotros, en frases enteras */
+  .puntos{display:grid;gap:11px;margin:26px 0 28px;}
+  .puntos li{position:relative;padding-left:27px;font-size:15.5px;color:var(--txt2);}
+  .puntos li::before{content:"";position:absolute;left:0;top:8px;width:13px;height:13px;
+                     border-radius:50%;border:1.5px solid var(--rojo);}
+  .puntos li::after{content:"";position:absolute;left:4px;top:11.5px;width:5px;height:2.5px;
+                    border-left:1.5px solid var(--rojo);border-bottom:1.5px solid var(--rojo);
+                    transform:rotate(-45deg);}
 
   /* ====== galeria de videos ====== */
   /* ====== carrusel: se arrastra de costado, con flechas en la compu ====== */
@@ -537,7 +538,6 @@
     .specs b{font-size:20px;}
     .via{padding:30px 24px;}
     .cab{margin-bottom:42px;}
-    .datos{grid-template-columns:1fr;}
     .fcols{grid-template-columns:1fr;gap:28px;}
     .cierre .in{padding:80px 0;}
     .tira span{font-size:17px;}
@@ -737,12 +737,12 @@
         <p class="lead">Si tenés una ferretería, un corralón o una casa de herramientas,
         trabajamos para que no te falte nada. Depósito propio en Morón, reposición semanal
         y la lista de precios actualizada todas las semanas.</p>
-        <div class="datos">
-          <div><b>Semanal</b><span>Lista de precios al día</span></div>
-          <div><b>Directo</b><span>Trato con tu vendedor</span></div>
-          <div><b>Oficial</b><span>Garantía de fábrica</span></div>
-          <div><b>Zona oeste</b><span>Reparto propio</span></div>
-        </div>
+        <ul class="puntos">
+          <li>Lista de precios mayorista actualizada todas las semanas</li>
+          <li>Tratás siempre con el mismo vendedor, sin intermediarios</li>
+          <li>Garantía oficial de fábrica en todas las marcas</li>
+          <li>Reparto propio en zona oeste y envíos a todo el país</li>
+        </ul>
         <div class="accs">
           <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Tengo%20un%20comercio%20y%20quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
             Solicitar la lista mayorista
