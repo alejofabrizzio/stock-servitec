@@ -388,23 +388,26 @@
            border:1px solid rgba(227,7,19,.42);border-radius:999px;padding:4px 10px;}
   .fm p{font-size:14.5px;color:var(--txt3);line-height:1.55;}
 
-  /* ====== logos de las marcas ====== */
-  .logos{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linea);
-         border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;}
-  .lg{background:var(--neg2);display:flex;flex-direction:column;align-items:center;
-      justify-content:center;gap:14px;padding:38px 24px;transition:.4s var(--ease);
-      min-height:168px;text-align:center;}
-  .lg:hover{background:var(--neg3);}
-  /* todos en blanco para que se vean parejos; al pasar el mouse, su color */
-  .lg img{height:38px;width:auto;max-width:170px;object-fit:contain;
-          filter:brightness(0) invert(1);opacity:.78;transition:.4s var(--ease);}
-  .lg:hover img{filter:none;opacity:1;}
-  .lg .ofi2{font-size:9px;font-stretch:75%;text-transform:uppercase;letter-spacing:.17em;
-            font-weight:700;color:var(--txt3);transition:.3s;}
-  .lg:hover .ofi2{color:var(--rojo);}
-  .lg.solotexto b{font-size:19px;font-weight:800;font-stretch:88%;letter-spacing:.03em;
-                  color:var(--txt2);}
-  .masmarcas{margin-top:22px;font-size:14px;color:var(--txt3);text-align:center;}
+  /* ====== placas de marca: el logo de cada una, con su color ====== */
+  .logos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  .lg{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:3/2;
+      border:1px solid var(--linea);background:var(--neg2);transition:.4s var(--ease);}
+  .lg img{width:100%;height:100%;object-fit:cover;display:block;
+          transition:transform .55s var(--ease);}
+  .lg:hover{border-color:var(--rojo);transform:translateY(-3px);}
+  .lg:hover img{transform:scale(1.05);}
+  .lg .ofi2{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 14px 11px;
+            font-size:9px;font-stretch:75%;text-transform:uppercase;letter-spacing:.16em;
+            font-weight:700;color:#fff;text-align:center;opacity:0;transition:.35s var(--ease);
+            background:linear-gradient(180deg,rgba(10,10,11,0),rgba(10,10,11,.9));}
+  .lg:hover .ofi2{opacity:1;}
+  .lg.solotexto{display:flex;align-items:center;justify-content:center;
+                background:var(--neg2);flex-direction:column;gap:8px;padding:14px;
+                text-align:center;}
+  .lg.solotexto b{font-size:clamp(14px,1.5vw,19px);font-weight:800;font-stretch:88%;
+                  letter-spacing:.03em;color:var(--txt);line-height:1.15;}
+  .lg.solotexto .ofi2{position:static;opacity:1;background:none;padding:0;color:var(--txt3);}
+  .masmarcas{margin-top:20px;font-size:14px;color:var(--txt3);text-align:center;}
   .masmarcas b{color:var(--txt2);font-weight:600;}
 
   /* ====== pestanas de rubro ====== */
@@ -534,9 +537,7 @@
     .cinta .pie2 b{font-size:14px;}
     .cinta .pie2 span{font-size:11.5px;}
     .cinta .nro2{top:10px;left:10px;font-size:9px;padding:4px 9px;}
-    .logos{grid-template-columns:repeat(2,1fr);}
-    .lg{padding:28px 16px;min-height:132px;}
-    .lg img{height:30px;}
+    .logos{grid-template-columns:repeat(2,1fr);gap:9px;}
     .prod{width:170px;}
     .rubro-fila{margin-bottom:34px;}
   }
@@ -635,26 +636,40 @@
       <p class="eyebrow">Marcas</p>
       <h2 class="tit">Distribuidor oficial, <span class="serif">no revendedor</span></h2>
       <p class="lead">Compramos directo de fábrica. Por eso tenemos precio, stock y la garantía
-      oficial de cada marca, con repuestos y servicio técnico.</p>
+      oficial de cada marca, con repuestos y servicio técnico. Tocá una marca y te pasamos su catálogo.</p>
     </div>
     <div class="logos rv">
       <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20L%C3%BCsqtoff" target="_blank" rel="noopener">
-        <img src="img/marcas/lusqtoff.png" alt="Lüsqtoff"><span class="ofi2">Distribuidor oficial</span>
+        <img src="img/marcas/lusqtoff.jpg" alt="Servitec MG SRL, distribuidor oficial de Lüsqtoff" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
       <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Omaha" target="_blank" rel="noopener">
-        <img src="img/marcas/omaha.png" alt="Omaha"><span class="ofi2">Distribuidor oficial</span>
+        <img src="img/marcas/omaha.jpg" alt="Servitec MG SRL, distribuidor oficial de Omaha" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
       <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Gamma" target="_blank" rel="noopener">
-        <img src="img/marcas/gamma.png" alt="Gamma"><span class="ofi2">Distribuidor oficial</span>
+        <img src="img/marcas/gamma.jpg" alt="Servitec MG SRL, distribuidor oficial de Gamma" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
       <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20EMTOP" target="_blank" rel="noopener">
-        <img src="img/marcas/emtop.png" alt="EMTOP"><span class="ofi2">Distribuidor oficial</span>
+        <img src="img/marcas/emtop.jpg" alt="Servitec MG SRL, distribuidor oficial de EMTOP" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Kalydon" target="_blank" rel="noopener">
-        <img src="img/marcas/kalydon.png" alt="Kalydon Tools · WADFOW, KLD y CAT"><span class="ofi2">WADFOW · KLD · CAT</span>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20WADFOW" target="_blank" rel="noopener">
+        <img src="img/marcas/wadfow.jpg" alt="Servitec MG SRL, distribuidor oficial de WADFOW" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20KLD" target="_blank" rel="noopener">
+        <img src="img/marcas/kld.jpg" alt="Servitec MG SRL, distribuidor oficial de KLD" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20CAT" target="_blank" rel="noopener">
+        <img src="img/marcas/cat.jpg" alt="Servitec MG SRL, distribuidor oficial de CAT" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
       <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Konan" target="_blank" rel="noopener">
-        <img src="img/marcas/konan.png" alt="Konan"><span class="ofi2">Distribuidor oficial</span>
+        <img src="img/marcas/konan.jpg" alt="Servitec MG SRL, distribuidor oficial de Konan" loading="lazy">
+        <span class="ofi2">Distribuidor oficial</span>
       </a>
       <a class="lg solotexto" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Sideral" target="_blank" rel="noopener">
         <b>SIDERAL</b><span class="ofi2">Electrodos y alambre</span>
@@ -664,7 +679,7 @@
       </a>
     </div>
     <p class="masmarcas rv">También trabajamos <b>Orebro</b> y la línea <b>Black Series</b> e
-    <b>Iron Volt 18 V</b> de Lüsqtoff. Tocá una marca y te pasamos su catálogo.</p>
+    <b>Iron Volt 18 V</b> de Lüsqtoff.</p>
   </section>
 
 <!-- ======================= REVENDEDORES ======================= -->
