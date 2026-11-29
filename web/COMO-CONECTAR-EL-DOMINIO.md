@@ -92,3 +92,27 @@ Ese paso pide clave fiscal, asi que lo hace Alejo.
 
 Como la zona ya esta completa del otro lado, el correo no deberia cortarse:
 al propagar, los MX siguen apuntando a los mismos servidores de hostmar.
+
+## Cambio de plan, 29/11/2026 18:40
+
+Alejo no tiene a mano la clave fiscal de la SRL, asi que NIC.ar queda
+frenado. Para no depender de eso, la web pasa a **servitecmg.vercel.app**,
+que es gratis, sale al aire al instante y se puede dictar por telefono.
+Todas las direcciones del sitio apuntan ahi.
+
+La zona del correo ya cargada en Vercel **se deja como esta**: no molesta
+y queda lista para el dia que se consiga el acceso.
+
+Segun lo que paso Alejo, hoy 29/11 la delegacion habria cambiado de
+`ns3/ns4.hostmar.com` a `ns1/ns2.donweb.com`. A las 18:40 todavia no se
+ve propagado (sigue dando hostmar desde 8.8.8.8). Si eso se confirma, el
+DNS pasa a administrarse desde el panel nuevo de Donweb y conviene
+reintentar por ahi antes que por NIC.ar.
+
+### Para cuando el dominio se destrabe
+
+1. En el DNS: `A @ -> 216.198.79.1` y `CNAME www -> 7a3abd53192eb013.vercel-dns-017.com.`
+   (o delegar a ns1/ns2.vercel-dns.com, que ya tiene la zona cargada).
+2. En el repo: reemplazar `https://servitecmg.vercel.app` por
+   `https://servitecmg.com.ar` en los 20 archivos.
+3. Verificar que `ventas@servitecmg.com.ar` siga recibiendo.
