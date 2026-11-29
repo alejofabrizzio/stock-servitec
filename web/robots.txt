@@ -1,5 +1,5 @@
-# Servitec MG SRL · https://servitecmg.com.ar
+# Servitec MG SRL · https://stock-servitec-web.vercel.app
 User-agent: *
 Allow: /
 
-Sitemap: https://servitecmg.com.ar/sitemap.xml
+Sitemap: https://stock-servitec-web.vercel.app/sitemap.xml
