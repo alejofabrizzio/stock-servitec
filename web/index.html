@@ -226,7 +226,7 @@
 
   /* ====== hero ====== */
   .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;
-        padding:140px 0 0;overflow:hidden;}
+        padding:140px 0 86px;overflow:hidden;}
   .hero .bg{position:absolute;inset:0;z-index:0;}
   .hero .bg picture{display:block;width:100%;height:100%;}
   .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 50%;
@@ -243,14 +243,6 @@
   .hero .display{max-width:15ch;margin:20px 0 0;}
   .hero .lead{margin-top:24px;}
   .hero .accs{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;}
-  /* ficha tecnica al pie de la portada */
-  .specs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;
-         border-top:1px solid rgba(255,255,255,.18);}
-  .specs div{padding:22px 22px 26px;border-left:1px solid rgba(255,255,255,.1);}
-  .specs div:first-child{border-left:0;padding-left:0;}
-  .specs b{display:block;font-size:25px;font-weight:700;letter-spacing:-.03em;line-height:1.1;}
-  .specs span{display:block;font-size:10.5px;color:var(--txt3);margin-top:5px;
-              font-stretch:75%;text-transform:uppercase;letter-spacing:.15em;font-weight:600;}
 
   /* ====== marquee ====== */
   .tira{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);
@@ -515,7 +507,6 @@
   /* en monitores grandes el contenido respira un poco mas */
   @media(min-width:1600px){
     :root{--ancho:1440px;}
-    .specs b{font-size:28px;}
   }
   @media(max-width:1100px){
     .duo{grid-template-columns:1fr;gap:36px;}
@@ -526,8 +517,6 @@
     .fcols{grid-template-columns:1fr 1fr;gap:32px;}
     .links,.nav .btn{display:none;}
     .burger{display:flex;}
-    .specs{grid-template-columns:repeat(2,1fr);}
-    .specs div:nth-child(3){border-left:0;padding-left:0;}
     .redes{grid-template-columns:1fr;}
     .flash .fl{height:180px;}
     .logos{grid-template-columns:repeat(3,1fr);}
@@ -536,11 +525,8 @@
     body{font-size:16px;}
     .wrap{padding:0 20px;}
     section{padding:62px 0;}
-    .hero{padding:118px 0 0;min-height:92svh;}
+    .hero{padding:118px 0 64px;min-height:92svh;}
     .hero .display{max-width:none;}
-    .specs{margin-top:38px;}
-    .specs div{padding:16px 14px 18px;}
-    .specs b{font-size:20px;}
     .via{padding:30px 24px;}
     .cab{margin-bottom:42px;}
     .fcols{grid-template-columns:1fr;gap:28px;}
@@ -626,11 +612,6 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </div>
-    <div class="specs">
-      <div><b>10</b><span>Marcas oficiales</span></div>
-      <div><b>+2.000</b><span>Artículos en depósito</span></div>
-      <div><b>Semanal</b><span>Reposición de stock</span></div>
-      <div><b>Todo el país</b><span>Envíos por transporte</span></div>
     </div>
   </div>
 </header>
