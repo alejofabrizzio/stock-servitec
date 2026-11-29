@@ -337,6 +337,20 @@
                color:#fff;background:rgba(10,10,11,.62);backdrop-filter:blur(8px);
                padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.18);}
 
+  /* ====== franja de flashes: clips cortos a todo el ancho ====== */
+  .flash{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;background:var(--linea);
+         border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);}
+  .flash .fl{position:relative;overflow:hidden;background:var(--neg2);height:230px;}
+  .flash video,.flash img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .flash video{opacity:0;transition:opacity .7s var(--ease);}
+  .flash video.viendo{opacity:1;}
+  .flash .fl::after{content:"";position:absolute;inset:0;
+     background:linear-gradient(180deg,rgba(10,10,11,.35),rgba(10,10,11,.1) 45%,rgba(10,10,11,.5));
+     pointer-events:none;}
+  .flash .rotulo{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:14px 14px 13px;
+                 font-size:9.5px;font-stretch:75%;text-transform:uppercase;letter-spacing:.17em;
+                 font-weight:700;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75);}
+
   /* ====== los dos caminos ====== */
   .caminos{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:stretch;}
   .via{position:relative;border:1px solid var(--linea);border-radius:var(--radio);
@@ -515,6 +529,7 @@
     .specs{grid-template-columns:repeat(2,1fr);}
     .specs div:nth-child(3){border-left:0;padding-left:0;}
     .redes{grid-template-columns:1fr;}
+    .flash .fl{height:180px;}
     .logos{grid-template-columns:repeat(3,1fr);}
   }
   @media(max-width:760px){
@@ -538,6 +553,10 @@
     .cinta .pie2 span{font-size:11.5px;}
     .cinta .nro2{top:10px;left:10px;font-size:9px;padding:4px 9px;}
     .logos{grid-template-columns:repeat(2,1fr);gap:9px;}
+    .flash{grid-template-columns:repeat(3,1fr);}
+    .flash .fl{height:150px;}
+    .flash .fl:nth-child(n+4){display:none;}
+    .flash .rotulo{font-size:8.5px;padding:9px;}
     .prod{width:170px;}
     .rubro-fila{margin-bottom:34px;}
   }
@@ -560,7 +579,7 @@
       <a href="#smgshop">SMG Shop</a>
       <a href="#contacto">Contacto</a>
     </div>
-    <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">
+    <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
       Pedir catálogo
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
@@ -578,7 +597,7 @@
   <a class="ml" href="#smgshop">SMG Shop</a>
   <a class="ml" href="#contacto">Contacto</a>
   <div class="accs">
-    <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">Solicitar catálogo mayorista</a>
+    <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">Solicitar catálogo mayorista</a>
     <a class="btn btn-ghost" href="https://smgshoptienda.com" target="_blank" rel="noopener">Comprar por unidad en SMG Shop</a>
   </div>
 </div>
@@ -599,7 +618,7 @@
     <p class="lead">Trabajamos directo con fábrica. Le vendemos por mayor a ferreterías,
     corralones, talleres y obras de todo el país, con garantía oficial y stock propio en Morón.</p>
     <div class="accs">
-      <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">
+      <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
         Solicitar catálogo mayorista
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -639,49 +658,79 @@
       oficial de cada marca, con repuestos y servicio técnico. Tocá una marca y te pasamos su catálogo.</p>
     </div>
     <div class="logos rv">
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20L%C3%BCsqtoff" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20L%C3%BCsqtoff." target="_blank" rel="noopener">
         <img src="img/marcas/lusqtoff.jpg" alt="Servitec MG SRL, distribuidor oficial de Lüsqtoff" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Omaha" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20Omaha." target="_blank" rel="noopener">
         <img src="img/marcas/omaha.jpg" alt="Servitec MG SRL, distribuidor oficial de Omaha" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Gamma" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20Gamma." target="_blank" rel="noopener">
         <img src="img/marcas/gamma.jpg" alt="Servitec MG SRL, distribuidor oficial de Gamma" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20EMTOP" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20EMTOP." target="_blank" rel="noopener">
         <img src="img/marcas/emtop.jpg" alt="Servitec MG SRL, distribuidor oficial de EMTOP" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20WADFOW" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20WADFOW." target="_blank" rel="noopener">
         <img src="img/marcas/wadfow.jpg" alt="Servitec MG SRL, distribuidor oficial de WADFOW" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20KLD" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20KLD." target="_blank" rel="noopener">
         <img src="img/marcas/kld.jpg" alt="Servitec MG SRL, distribuidor oficial de KLD" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20CAT" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20CAT." target="_blank" rel="noopener">
         <img src="img/marcas/cat.jpg" alt="Servitec MG SRL, distribuidor oficial de CAT" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Konan" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20Konan." target="_blank" rel="noopener">
         <img src="img/marcas/konan.jpg" alt="Servitec MG SRL, distribuidor oficial de Konan" loading="lazy">
         <span class="ofi2">Distribuidor oficial</span>
       </a>
-      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Sideral" target="_blank" rel="noopener">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20de%20Sideral." target="_blank" rel="noopener">
         <img src="img/marcas/sideral.jpg" alt="Servitec MG SRL, distribuidor oficial de Sideral" loading="lazy">
         <span class="ofi2">Electrodos y alambre</span>
       </a>
-      <a class="lg solotexto" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20consultar%20por%20Truper" target="_blank" rel="noopener">
+      <a class="lg solotexto" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20consultar%20por%20Truper." target="_blank" rel="noopener">
         <b>TRUPER · PRETUL</b><span class="ofi2">Consultar disponibilidad</span>
       </a>
     </div>
     <p class="masmarcas rv">También trabajamos <b>Orebro</b> y la línea <b>Black Series</b> e
     <b>Iron Volt 18 V</b> de Lüsqtoff.</p>
   </section>
+
+<!-- ======================= CATÁLOGO SIN PRECIOS ======================= -->
+<section id="catalogo" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cab rv">
+      <p class="eyebrow">Catálogo</p>
+      <h2 class="tit">Mirá qué <span class="serif">tenemos</span></h2>
+      <p class="lead">Una muestra de lo que hay en el depósito, rubro por rubro. Los precios
+      mayoristas van aparte: se piden por WhatsApp y son solo para revendedores.</p>
+    </div>
+
+    <div class="rv">
+      <div class="pes" id="pesRubros" role="tablist" aria-label="Rubros del catálogo"></div>
+      <div class="carru" id="carruCat">
+        <div class="riel" id="rielCat"></div>
+        <button class="fle izq" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="fle der" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+
+      <div class="cat-aviso">
+        <p><b>Esto es solo una parte.</b> En el depósito hay más de dos mil artículos.
+        Pedinos el catálogo completo con la lista mayorista y te lo pasamos al toque.</p>
+        <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20completo%20con%20los%20precios%20mayoristas." target="_blank" rel="noopener">
+          Pedir el catálogo completo
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ======================= REVENDEDORES ======================= -->
 <section id="mayorista" style="padding-top:0;">
@@ -700,7 +749,7 @@
           <div><b>Zona oeste</b><span>Reparto propio</span></div>
         </div>
         <div class="accs">
-          <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20tengo%20un%20comercio%20y%20quiero%20la%20lista%20de%20precios%20mayorista" target="_blank" rel="noopener">
+          <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Tengo%20un%20comercio%20y%20quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
             Solicitar la lista mayorista
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -712,6 +761,41 @@
     </div>
   </div>
 </section>
+
+
+<!-- ======================= FLASHES ======================= -->
+<div class="flash" aria-label="El depósito de Servitec en movimiento">
+  <figure class="fl">
+    <img src="flash/clave-poster.jpg" alt="Estanterías cargadas en Servitec MG SRL" loading="lazy">
+    <video src="flash/clave.mp4" poster="flash/clave-poster.jpg" muted loop playsinline
+           preload="none" aria-label="Estanterías cargadas"></video>
+    <figcaption class="rotulo">Estanterías cargadas</figcaption>
+  </figure>
+  <figure class="fl">
+    <img src="flash/cajas-poster.jpg" alt="Marcas por pallet en Servitec MG SRL" loading="lazy">
+    <video src="flash/cajas.mp4" poster="flash/cajas-poster.jpg" muted loop playsinline
+           preload="none" aria-label="Marcas por pallet"></video>
+    <figcaption class="rotulo">Marcas por pallet</figcaption>
+  </figure>
+  <figure class="fl">
+    <img src="flash/estiba-poster.jpg" alt="Pasillo del depósito en Servitec MG SRL" loading="lazy">
+    <video src="flash/estiba.mp4" poster="flash/estiba-poster.jpg" muted loop playsinline
+           preload="none" aria-label="Pasillo del depósito"></video>
+    <figcaption class="rotulo">Pasillo del depósito</figcaption>
+  </figure>
+  <figure class="fl">
+    <img src="flash/vereda-poster.jpg" alt="Mercadería que llega en Servitec MG SRL" loading="lazy">
+    <video src="flash/vereda.mp4" poster="flash/vereda-poster.jpg" muted loop playsinline
+           preload="none" aria-label="Mercadería que llega"></video>
+    <figcaption class="rotulo">Mercadería que llega</figcaption>
+  </figure>
+  <figure class="fl">
+    <img src="flash/autoelev-poster.jpg" alt="Descarga en la puerta en Servitec MG SRL" loading="lazy">
+    <video src="flash/autoelev.mp4" poster="flash/autoelev-poster.jpg" muted loop playsinline
+           preload="none" aria-label="Descarga en la puerta"></video>
+    <figcaption class="rotulo">Descarga en la puerta</figcaption>
+  </figure>
+</div>
 
 <!-- ======================= CATÁLOGO A PEDIDO ======================= -->
 <section style="padding-top:0;">
@@ -730,7 +814,7 @@
         lo tuyo es <a href="#smgshop" style="color:var(--rojo);font-weight:600;">SMG Shop</a>,
         nuestra tienda al público.</p>
         <div class="accs">
-          <a class="btn btn-claro" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">
+          <a class="btn btn-claro" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
             Solicitar el catálogo
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -836,7 +920,7 @@
           <li>Garantía oficial de fábrica en todas las marcas</li>
         </ul>
         <div class="abajo">
-          <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">
+          <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
             Solicitar catálogo
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -862,36 +946,6 @@
         </div>
       </article>
 
-    </div>
-  </div>
-</section>
-
-<!-- ======================= CATÁLOGO SIN PRECIOS ======================= -->
-<section id="catalogo" style="padding-top:0;">
-  <div class="wrap">
-    <div class="cab rv">
-      <p class="eyebrow">Catálogo</p>
-      <h2 class="tit">Mirá qué <span class="serif">tenemos</span></h2>
-      <p class="lead">Una muestra de lo que hay en el depósito, rubro por rubro. Los precios
-      mayoristas van aparte: se piden por WhatsApp y son solo para revendedores.</p>
-    </div>
-
-    <div class="rv">
-      <div class="pes" id="pesRubros" role="tablist" aria-label="Rubros del catálogo"></div>
-      <div class="carru" id="carruCat">
-        <div class="riel" id="rielCat"></div>
-        <button class="fle izq" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <button class="fle der" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-
-      <div class="cat-aviso">
-        <p><b>Esto es solo una parte.</b> En el depósito hay más de dos mil artículos.
-        Pedinos el catálogo completo con la lista mayorista y te lo pasamos al toque.</p>
-        <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20completo%20con%20precios%20mayoristas" target="_blank" rel="noopener">
-          Pedir el catálogo completo
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
     </div>
   </div>
 </section>
@@ -986,7 +1040,7 @@
     <p class="lead">Escribinos por WhatsApp, contanos de dónde sos y te pasamos el catálogo
     mayorista con el stock del día.</p>
     <div class="accs">
-      <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">
+      <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">
         Solicitar catálogo mayorista
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -1023,7 +1077,7 @@
       <div>
         <h4>Comprar</h4>
         <ul>
-          <li><a href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20solicitar%20el%20cat%C3%A1logo%20mayorista" target="_blank" rel="noopener">Catálogo mayorista</a></li>
+          <li><a href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20vi%20la%20p%C3%A1gina%20web%20oficial.%20Quiero%20el%20stock%20digital%20con%20la%20lista%20mayorista." target="_blank" rel="noopener">Catálogo mayorista</a></li>
           <li><a href="https://smgshoptienda.com" target="_blank" rel="noopener">SMG Shop · por unidad</a></li>
           <li><a href="https://instagram.com/servitec_mg" target="_blank" rel="noopener">@servitec_mg</a></li>
           <li><a href="https://instagram.com/servitec.shop" target="_blank" rel="noopener">@servitec.shop</a></li>
@@ -1089,7 +1143,7 @@
 
   // Los videos arrancan solos al entrar en pantalla y se frenan al salir:
   // asi el visitante no descarga lo que no llega a ver.
-  var cintas = document.querySelectorAll('.cinta video, .media video');
+  var cintas = document.querySelectorAll('.cinta video, .media video, .flash video');
   if (cintas.length && 'IntersectionObserver' in window){
     cintas.forEach(function(v){
       v.addEventListener('playing', function(){ v.classList.add('viendo'); });
