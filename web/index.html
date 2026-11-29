@@ -251,7 +251,7 @@
   }
 
   /* ====== galeria de videos ====== */
-  .cintas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .cintas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
   .cinta{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--neg2);
          aspect-ratio:9/16;border:1px solid var(--linea);transition:.45s var(--ease);}
   .cinta:hover{border-color:#3a3a44;transform:translateY(-4px);}
@@ -310,8 +310,9 @@
   .duo{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
   .duo.inv .media{order:-1;}
   .media{position:relative;border-radius:var(--radio);overflow:hidden;}
-  .media img{width:100%;height:560px;object-fit:cover;transition:transform 1.2s var(--ease);}
-  .media:hover img{transform:scale(1.04);}
+  .media img,.media video{width:100%;height:560px;object-fit:cover;display:block;
+                          transition:transform 1.2s var(--ease);background:var(--neg2);}
+  .media:hover img,.media:hover video{transform:scale(1.04);}
   .duo .texto h2{margin-bottom:22px;}
   .duo .texto .lead{margin-bottom:28px;}
   .duo .accs{display:flex;flex-wrap:wrap;gap:12px;}
@@ -371,10 +372,10 @@
   .wa:hover{transform:scale(1.08);}
   .wa svg{width:29px;height:29px;fill:currentColor;}
 
-  @media(max-width:1020px){
+  @media(max-width:1100px){
     .duo{grid-template-columns:1fr;gap:38px;}
     .duo.inv .media{order:0;}
-    .media img{height:380px;}
+    .media img,.media video{height:380px;}
     .contacto{grid-template-columns:1fr;gap:28px;}
     .caminos{grid-template-columns:1fr;}
     .fcols{grid-template-columns:1fr 1fr;gap:34px;}
@@ -512,7 +513,7 @@
         </div>
       </div>
       <div class="media rv">
-        <img src="img/deposito.jpg" alt="Depósito mayorista de Servitec con herramientas WADFOW, KLD y Lüsqtoff en estanterías" loading="lazy">
+        <img src="img/deposito-alto.jpg" alt="Estanterías del depósito de Servitec en Morón, cargadas de pallets de herramientas Lüsqtoff" loading="lazy">
       </div>
     </div>
   </div>
@@ -535,16 +536,34 @@
                muted loop playsinline preload="none" aria-label="Recorrido por el depósito"></video>
         <span class="velo"></span>
         <span class="nro2">01</span>
-        <figcaption class="pie2"><b>El depósito</b><span>Estanterías llenas, stock propio en Morón</span></figcaption>
+        <figcaption class="pie2"><b>El depósito</b><span>Stock propio en Morón</span></figcaption>
       </figure>
 
       <figure class="cinta">
-        <img class="cartel" src="video/despacho-poster.jpg" alt="Apilador cargando pallets de herramientas en la camioneta de reparto">
-        <video src="video/despacho.mp4" poster="video/despacho-poster.jpg"
-               muted loop playsinline preload="none" aria-label="Carga de un pedido"></video>
+        <img class="cartel" src="video/estanteria-poster.jpg" alt="Estanterías del depósito cargadas de cajas de herramientas">
+        <video src="video/estanteria.mp4" poster="video/estanteria-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Estanterías cargadas"></video>
         <span class="velo"></span>
         <span class="nro2">02</span>
-        <figcaption class="pie2"><b>Cargando pedidos</b><span>Pallets listos para salir</span></figcaption>
+        <figcaption class="pie2"><b>Mercadería en estiba</b><span>Reposición todas las semanas</span></figcaption>
+      </figure>
+
+      <figure class="cinta">
+        <img class="cartel" src="video/recepcion-poster.jpg" alt="Camión descargando pallets de herramientas en Servitec">
+        <video src="video/recepcion.mp4" poster="video/recepcion-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Camión descargando mercadería"></video>
+        <span class="velo"></span>
+        <span class="nro2">03</span>
+        <figcaption class="pie2"><b>Entra mercadería</b><span>Camiones directo de fábrica</span></figcaption>
+      </figure>
+
+      <figure class="cinta">
+        <img class="cartel" src="video/descarga-poster.jpg" alt="Autoelevador moviendo pallets de herramientas">
+        <video src="video/descarga.mp4" poster="video/descarga-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Autoelevador descargando pallets"></video>
+        <span class="velo"></span>
+        <span class="nro2">04</span>
+        <figcaption class="pie2"><b>Descarga</b><span>Pallets completos, no cajas sueltas</span></figcaption>
       </figure>
 
       <figure class="cinta">
@@ -552,17 +571,17 @@
         <video src="video/camioneta.mp4" poster="video/camioneta-poster.jpg"
                muted loop playsinline preload="none" aria-label="Camioneta de reparto cargada"></video>
         <span class="velo"></span>
-        <span class="nro2">03</span>
-        <figcaption class="pie2"><b>Reparto propio</b><span>Zona oeste y envíos a todo el país</span></figcaption>
+        <span class="nro2">05</span>
+        <figcaption class="pie2"><b>Reparto propio</b><span>Zona oeste y todo el país</span></figcaption>
       </figure>
 
       <figure class="cinta">
-        <img class="cartel" src="video/producto-poster.jpg" alt="Hidrolavadora en uso lavando un auto">
-        <video src="video/producto.mp4" poster="video/producto-poster.jpg"
-               muted loop playsinline preload="none" aria-label="Hidrolavadora trabajando"></video>
+        <img class="cartel" src="video/despacho-poster.jpg" alt="Apilador cargando pallets de herramientas en la camioneta de reparto">
+        <video src="video/despacho.mp4" poster="video/despacho-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Carga de un pedido"></video>
         <span class="velo"></span>
-        <span class="nro2">04</span>
-        <figcaption class="pie2"><b>Herramienta probada</b><span>Lo que vendemos, funcionando</span></figcaption>
+        <span class="nro2">06</span>
+        <figcaption class="pie2"><b>Cargando pedidos</b><span>Listos para salir a reparto</span></figcaption>
       </figure>
 
     </div>
@@ -655,7 +674,7 @@
   <div class="wrap">
     <div class="duo inv">
       <div class="media rv">
-        <img src="img/flota-wide.jpg" alt="Camioneta de reparto de Servitec MG SRL" loading="lazy">
+        <img src="img/flota-wide.jpg" alt="Camioneta de reparto de Servitec MG SRL en Morón" loading="lazy">
       </div>
       <div class="texto rv">
         <p class="eyebrow">Catálogo online</p>
@@ -718,7 +737,7 @@
 
 <!-- ======================= CIERRE ======================= -->
 <section class="cierre">
-  <div class="bg"><img src="img/deposito-wide.jpg" alt="" loading="lazy"></div>
+  <div class="bg"><img src="img/deposito-ancho.jpg" alt="" loading="lazy"></div>
   <div class="wrap in">
     <p class="eyebrow">Empecemos</p>
     <h2 class="tit">¿Arrancamos con tu <span class="serif">primer pedido</span>?</h2>
@@ -826,7 +845,7 @@
 
   // Los videos arrancan solos cuando entran en pantalla y se frenan al salir,
   // asi no se descarga nada que el visitante no llegue a ver.
-  var cintas = document.querySelectorAll('.cinta video');
+  var cintas = document.querySelectorAll('.cinta video, .media video');
   if (cintas.length && 'IntersectionObserver' in window){
     cintas.forEach(function(v){
       v.addEventListener('playing', function(){ v.classList.add('viendo'); });
