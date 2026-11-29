@@ -29,7 +29,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,400..800&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -165,8 +165,11 @@
   .wrap{width:100%;max-width:var(--ancho);margin:0 auto;padding:0 28px;}
 
   /* ====== tipografia ====== */
-  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;
-         letter-spacing:-.01em;}
+  /* El acento de los titulos: italica pesada en mayusculas, con filo.
+     Reemplaza a la cursiva fina, que quedaba demasiado blanda. */
+  .serif{font-style:italic;font-weight:800;font-stretch:112%;text-transform:uppercase;
+         letter-spacing:-.012em;color:var(--rojo);
+         -webkit-text-stroke:0.4px var(--rojo);}
   /* la condensada en mayusculas es la que le da el aire de taller */
   .tec{font-stretch:75%;text-transform:uppercase;letter-spacing:.14em;font-weight:600;}
   .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;
@@ -174,7 +177,7 @@
   .eyebrow::before{content:"";width:26px;height:1px;background:var(--rojo);flex:0 0 auto;}
   h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1.03;}
   .display{font-size:clamp(40px,6.8vw,96px);font-weight:700;}
-  .display .serif{font-weight:400;letter-spacing:-.02em;}
+  .display .serif{letter-spacing:-.022em;font-size:.95em;}
   h2.tit{font-size:clamp(30px,4.2vw,56px);}
   .lead{color:var(--txt2);font-size:clamp(16px,1.5vw,19px);line-height:1.62;max-width:58ch;}
 
@@ -260,8 +263,8 @@
   @keyframes correr{to{transform:translateX(-50%);}}
 
   /* ====== secciones ====== */
-  section{position:relative;padding:110px 0;}
-  .cab{max-width:64ch;margin-bottom:58px;}
+  section{position:relative;padding:84px 0;}
+  .cab{max-width:64ch;margin-bottom:44px;}
   .cab h2{margin:18px 0 18px;}
 
   .rv{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform .9s var(--ease);}
@@ -274,10 +277,10 @@
   }
 
   /* ====== bloque con foto ====== */
-  .duo{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center;}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center;}
   .duo.inv .media{order:-1;}
   .media{position:relative;border-radius:var(--radio);overflow:hidden;border:1px solid var(--linea);}
-  .media img,.media video{width:100%;height:540px;object-fit:cover;display:block;
+  .media img,.media video{width:100%;height:450px;object-fit:cover;display:block;
                           background:var(--neg2);transition:transform 1.2s var(--ease);}
   .media:hover img,.media:hover video{transform:scale(1.04);}
   .duo .texto h2{margin-bottom:20px;}
@@ -318,7 +321,6 @@
   .carru .pista-ind i.on{background:var(--rojo);width:34px;}
 
   .cintas .riel > figure{width:clamp(230px,27vw,320px);}
-  .fichasmarca .riel > article{width:clamp(270px,30vw,350px);}
   .cinta{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--neg2);
          aspect-ratio:9/16;border:1px solid var(--linea);transition:.45s var(--ease);}
   .cinta:hover{border-color:var(--linea2);transform:translateY(-4px);}
@@ -338,7 +340,7 @@
   /* ====== los dos caminos ====== */
   .caminos{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;align-items:stretch;}
   .via{position:relative;border:1px solid var(--linea);border-radius:var(--radio);
-       padding:40px 36px;overflow:hidden;background:var(--neg2);transition:.45s var(--ease);
+       padding:34px 32px;overflow:hidden;background:var(--neg2);transition:.45s var(--ease);
        display:flex;flex-direction:column;}
   .via:hover{border-color:var(--linea2);transform:translateY(-3px);}
   .via.principal{background:
@@ -376,7 +378,6 @@
   .rb p{font-size:14.5px;color:var(--txt3);line-height:1.56;}
 
   /* ====== marcas: fichas ====== */
-  .fichasmarca{position:relative;}
   .fm{border:1px solid var(--linea);border-radius:var(--radio);padding:26px 26px 28px;
       display:flex;flex-direction:column;
       background:var(--neg2);transition:.4s var(--ease);}
@@ -386,6 +387,56 @@
            font-stretch:75%;text-transform:uppercase;letter-spacing:.17em;font-weight:700;
            border:1px solid rgba(227,7,19,.42);border-radius:999px;padding:4px 10px;}
   .fm p{font-size:14.5px;color:var(--txt3);line-height:1.55;}
+
+  /* ====== logos de las marcas ====== */
+  .logos{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linea);
+         border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;}
+  .lg{background:var(--neg2);display:flex;flex-direction:column;align-items:center;
+      justify-content:center;gap:14px;padding:38px 24px;transition:.4s var(--ease);
+      min-height:168px;text-align:center;}
+  .lg:hover{background:var(--neg3);}
+  /* todos en blanco para que se vean parejos; al pasar el mouse, su color */
+  .lg img{height:38px;width:auto;max-width:170px;object-fit:contain;
+          filter:brightness(0) invert(1);opacity:.78;transition:.4s var(--ease);}
+  .lg:hover img{filter:none;opacity:1;}
+  .lg .ofi2{font-size:9px;font-stretch:75%;text-transform:uppercase;letter-spacing:.17em;
+            font-weight:700;color:var(--txt3);transition:.3s;}
+  .lg:hover .ofi2{color:var(--rojo);}
+  .lg.solotexto b{font-size:19px;font-weight:800;font-stretch:88%;letter-spacing:.03em;
+                  color:var(--txt2);}
+  .masmarcas{margin-top:22px;font-size:14px;color:var(--txt3);text-align:center;}
+  .masmarcas b{color:var(--txt2);font-weight:600;}
+
+  /* ====== pestanas de rubro ====== */
+  .pes{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:26px;
+       scrollbar-width:none;-ms-overflow-style:none;}
+  .pes::-webkit-scrollbar{display:none;}
+  .pes button{flex:0 0 auto;font-family:inherit;cursor:pointer;font-size:12.5px;font-weight:600;
+              padding:10px 17px;border-radius:999px;border:1px solid var(--linea);
+              background:var(--neg2);color:var(--txt2);transition:.3s var(--ease);white-space:nowrap;}
+  .pes button:hover{color:var(--txt);border-color:var(--linea2);}
+  .pes button.on{background:var(--rojo);border-color:var(--rojo);color:#fff;}
+
+  /* ====== catalogo sin precios ====== */
+  .rubro-fila{margin-bottom:46px;}
+  .rubro-cab{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;}
+  .rubro-cab h3{font-size:22px;letter-spacing:-.025em;}
+  .rubro-cab span{font-size:10px;font-stretch:75%;text-transform:uppercase;
+                  letter-spacing:.17em;font-weight:700;color:var(--txt3);}
+  .prod{width:216px;background:#fff;border-radius:12px;overflow:hidden;
+        transition:.35s var(--ease);border:1px solid #fff;}
+  .prod:hover{transform:translateY(-4px);border-color:var(--rojo);}
+  .prod img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;padding:10px;}
+  .prod .txt{padding:12px 14px 16px;border-top:1px solid #e9e9ec;}
+  .prod .txt b{display:block;font-size:12.8px;font-weight:600;color:#17171a;line-height:1.35;
+               min-height:2.7em;overflow:hidden;}
+  .prod .txt span{display:block;margin-top:7px;font-size:9px;font-stretch:75%;
+                  text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:var(--rojo);}
+  .cat-aviso{border:1px solid var(--linea);border-radius:var(--radio);background:var(--neg2);
+             padding:28px 32px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;
+             justify-content:space-between;margin-top:14px;}
+  .cat-aviso p{color:var(--txt2);font-size:15.5px;max-width:52ch;}
+  .cat-aviso b{color:var(--txt);}
 
   /* ====== instagram ====== */
   .redes{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
@@ -415,7 +466,7 @@
   .fi b{display:block;font-size:15px;font-weight:600;letter-spacing:-.01em;}
   .fi span{display:block;font-size:12.5px;color:var(--txt3);margin-top:1px;}
   .mapa{border-radius:var(--radio);overflow:hidden;border:1px solid var(--linea);filter:grayscale(.45);}
-  .mapa iframe{display:block;width:100%;height:460px;border:0;}
+  .mapa iframe{display:block;width:100%;height:400px;border:0;}
 
   /* ====== cierre ====== */
   .cierre{position:relative;overflow:hidden;padding:0;}
@@ -423,14 +474,14 @@
   .cierre .bg img{width:100%;height:100%;object-fit:cover;opacity:.3;}
   .cierre .bg::after{content:"";position:absolute;inset:0;
      background:linear-gradient(180deg,var(--neg) 0%,rgba(10,10,11,.74) 45%,var(--neg) 100%);}
-  .cierre .in{position:relative;z-index:2;text-align:center;padding:118px 0;}
+  .cierre .in{position:relative;z-index:2;text-align:center;padding:92px 0;}
   .cierre h2{margin:20px auto 22px;max-width:18ch;}
   .cierre .lead{margin:0 auto 34px;text-align:center;}
   .cierre .eyebrow{justify-content:center;}
   .cierre .accs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
 
   /* ====== pie ====== */
-  footer{border-top:1px solid var(--linea);padding:68px 0 32px;background:var(--neg);}
+  footer{border-top:1px solid var(--linea);padding:56px 0 30px;background:var(--neg);}
   .fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:40px;}
   footer h4{font-size:10.5px;font-stretch:75%;text-transform:uppercase;letter-spacing:.2em;
             color:var(--txt3);margin-bottom:18px;font-weight:700;}
@@ -452,7 +503,7 @@
   @media(max-width:1100px){
     .duo{grid-template-columns:1fr;gap:36px;}
     .duo.inv .media{order:0;}
-    .media img,.media video{height:380px;}
+    .media img,.media video{height:330px;}
     .contacto{grid-template-columns:1fr;gap:26px;}
     .caminos{grid-template-columns:1fr;}
     .fcols{grid-template-columns:1fr 1fr;gap:32px;}
@@ -461,11 +512,12 @@
     .specs{grid-template-columns:repeat(2,1fr);}
     .specs div:nth-child(3){border-left:0;padding-left:0;}
     .redes{grid-template-columns:1fr;}
+    .logos{grid-template-columns:repeat(3,1fr);}
   }
   @media(max-width:760px){
     body{font-size:16px;}
     .wrap{padding:0 20px;}
-    section{padding:74px 0;}
+    section{padding:62px 0;}
     .hero{padding:118px 0 0;min-height:92svh;}
     .hero .display{max-width:none;}
     .specs{margin-top:38px;}
@@ -482,6 +534,11 @@
     .cinta .pie2 b{font-size:14px;}
     .cinta .pie2 span{font-size:11.5px;}
     .cinta .nro2{top:10px;left:10px;font-size:9px;padding:4px 9px;}
+    .logos{grid-template-columns:repeat(2,1fr);}
+    .lg{padding:28px 16px;min-height:132px;}
+    .lg img{height:30px;}
+    .prod{width:170px;}
+    .rubro-fila{margin-bottom:34px;}
   }
 </style>
 </head>
@@ -498,7 +555,7 @@
       <a href="#marcas">Marcas</a>
       <a href="#mayorista">Revendedores</a>
       <a href="#pordentro">Por dentro</a>
-      <a href="#rubros">Rubros</a>
+      <a href="#catalogo">Catálogo</a>
       <a href="#smgshop">SMG Shop</a>
       <a href="#contacto">Contacto</a>
     </div>
@@ -516,7 +573,7 @@
   <a class="ml" href="#marcas">Marcas</a>
   <a class="ml" href="#mayorista">Revendedores</a>
   <a class="ml" href="#pordentro">Por dentro</a>
-  <a class="ml" href="#rubros">Rubros</a>
+  <a class="ml" href="#catalogo">Catálogo</a>
   <a class="ml" href="#smgshop">SMG Shop</a>
   <a class="ml" href="#contacto">Contacto</a>
   <div class="accs">
@@ -537,7 +594,7 @@
   </div>
   <div class="wrap in">
     <p class="eyebrow">Distribuidor oficial · Morón, Buenos Aires</p>
-    <h1 class="display">Distribuidor oficial de <span class="serif">herramientas</span></h1>
+    <h1 class="display">Distribuidor <span class="serif">oficial</span> de herramientas</h1>
     <p class="lead">Trabajamos directo con fábrica. Le vendemos por mayor a ferreterías,
     corralones, talleres y obras de todo el país, con garantía oficial y stock propio en Morón.</p>
     <div class="accs">
@@ -580,79 +637,35 @@
       <p class="lead">Compramos directo de fábrica. Por eso tenemos precio, stock y la garantía
       oficial de cada marca, con repuestos y servicio técnico.</p>
     </div>
-    <div class="fichasmarca carru rv">
-      <div class="riel">
-
-      <article class="fm">
-        <div class="nom">LÜSQTOFF</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>La línea más amplia que manejamos: herramientas eléctricas, a batería, soldadura,
-        jardín y construcción. Incluye la línea <b>Black Series</b> y las baterías
-        <b>Iron Volt 18 V</b>. Mayorista de Lüsqtoff en zona oeste.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">OMAHA</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>High Performance Tools. Herramientas eléctricas, hidrolavadoras, aspiradoras y
-        compresores. Somos distribuidor y mayorista de Omaha en Morón.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">GAMMA</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Herramientas eléctricas y manuales, incluida la línea <b>Gamma Select</b>.
-        Taladros, atornilladores de impacto a batería y equipamiento de taller, por pallet.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">EMTOP</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Herramientas eléctricas y a batería de línea profesional, con combos inalámbricos
-        de 20 V. Distribuidor mayorista de EMTOP en Buenos Aires.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">WADFOW</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Herramientas manuales, juegos de tubos, cajas de herramientas y equipamiento
-        de taller. Entra por Kalydon, junto con KLD y CAT.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">KLD · CAT</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Termofusoras, prensas hidráulicas, equipamiento de taller y herramientas
-        a batería de la línea CAT.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">SIDERAL</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Electrodos y alambre de soldadura, con stock permanente. Es de lo que más
-        rota en ferreterías y corralones.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">KONAN</div>
-        <span class="ofi">Distribuidor oficial</span>
-        <p>Línea completa de herramientas Konan. Catálogo a pedido para revendedores.</p>
-      </article>
-
-      <article class="fm">
-        <div class="nom">TRUPER · PRETUL</div>
-        <span class="ofi">Distribuidor</span>
-        <p>Herramientas manuales y accesorios Truper y Pretul. Consultá disponibilidad,
-        porque esta línea va por lotes.</p>
-      </article>
-
-      </div>
-      <button class="fle izq" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-      <button class="fle der" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      <div class="pista-ind" aria-hidden="true"></div>
+    <div class="logos rv">
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20L%C3%BCsqtoff" target="_blank" rel="noopener">
+        <img src="img/marcas/lusqtoff.png" alt="Lüsqtoff"><span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Omaha" target="_blank" rel="noopener">
+        <img src="img/marcas/omaha.png" alt="Omaha"><span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Gamma" target="_blank" rel="noopener">
+        <img src="img/marcas/gamma.png" alt="Gamma"><span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20EMTOP" target="_blank" rel="noopener">
+        <img src="img/marcas/emtop.png" alt="EMTOP"><span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Kalydon" target="_blank" rel="noopener">
+        <img src="img/marcas/kalydon.png" alt="Kalydon Tools · WADFOW, KLD y CAT"><span class="ofi2">WADFOW · KLD · CAT</span>
+      </a>
+      <a class="lg" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Konan" target="_blank" rel="noopener">
+        <img src="img/marcas/konan.png" alt="Konan"><span class="ofi2">Distribuidor oficial</span>
+      </a>
+      <a class="lg solotexto" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20de%20Sideral" target="_blank" rel="noopener">
+        <b>SIDERAL</b><span class="ofi2">Electrodos y alambre</span>
+      </a>
+      <a class="lg solotexto" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20consultar%20por%20Truper" target="_blank" rel="noopener">
+        <b>TRUPER · PRETUL</b><span class="ofi2">Consultar disponibilidad</span>
+      </a>
     </div>
-  </div>
-</section>
+    <p class="masmarcas rv">También trabajamos <b>Orebro</b> y la línea <b>Black Series</b> e
+    <b>Iron Volt 18 V</b> de Lüsqtoff. Tocá una marca y te pasamos su catálogo.</p>
+  </section>
 
 <!-- ======================= REVENDEDORES ======================= -->
 <section id="mayorista" style="padding-top:0;">
@@ -837,24 +850,32 @@
   </div>
 </section>
 
-<!-- ======================= RUBROS ======================= -->
-<section id="rubros" style="padding-top:0;">
+<!-- ======================= CATÁLOGO SIN PRECIOS ======================= -->
+<section id="catalogo" style="padding-top:0;">
   <div class="wrap">
     <div class="cab rv">
-      <p class="eyebrow">Qué vendemos</p>
-      <h2 class="tit">Todos los rubros, un <span class="serif">solo proveedor</span></h2>
-      <p class="lead">Más de dos mil artículos en depósito propio en Morón. Lo que no está a la
-      vista, lo conseguimos.</p>
+      <p class="eyebrow">Catálogo</p>
+      <h2 class="tit">Mirá qué <span class="serif">tenemos</span></h2>
+      <p class="lead">Una muestra de lo que hay en el depósito, rubro por rubro. Los precios
+      mayoristas van aparte: se piden por WhatsApp y son solo para revendedores.</p>
     </div>
-    <div class="rubros rv">
-      <article class="rb"><div class="nro">Rubro 01</div><h3>Eléctricas y a batería</h3><p>Taladros, atornilladores, rotomartillos, amoladoras, sierras, caladoras, lijadoras y pulidoras.</p></article>
-      <article class="rb"><div class="nro">Rubro 02</div><h3>Soldadura</h3><p>Soldadoras inverter, MIG, TIG y MMA, electrodos, alambre Sideral, caretas y accesorios.</p></article>
-      <article class="rb"><div class="nro">Rubro 03</div><h3>Jardín y exterior</h3><p>Cortadoras de césped, bordeadoras, motosierras, desmalezadoras, sopladoras y tijeras de poda.</p></article>
-      <article class="rb"><div class="nro">Rubro 04</div><h3>Construcción</h3><p>Demoledores, hormigoneras, vibradores de hormigón, cortadoras de cerámica y compactadoras.</p></article>
-      <article class="rb"><div class="nro">Rubro 05</div><h3>Taller y máquinas de banco</h3><p>Compresores, llaves de impacto, criques y gatos hidráulicos, morsas, esmeriles y bancos de trabajo.</p></article>
-      <article class="rb"><div class="nro">Rubro 06</div><h3>Hidrolavadoras y bombas</h3><p>Hidrolavadoras, aspiradoras, bombas de agua, presurizadores, generadores y grupos electrógenos.</p></article>
-      <article class="rb"><div class="nro">Rubro 07</div><h3>Herramientas manuales</h3><p>Llaves, juegos de tubos, alicates, pinzas, martillos, destornilladores y cajas de herramientas.</p></article>
-      <article class="rb"><div class="nro">Rubro 08</div><h3>Seguridad y medición</h3><p>Cascos, guantes, antiparras, arneses, niveles láser, metros, reflectores LED y escaleras.</p></article>
+
+    <div class="rv">
+      <div class="pes" id="pesRubros" role="tablist" aria-label="Rubros del catálogo"></div>
+      <div class="carru" id="carruCat">
+        <div class="riel" id="rielCat"></div>
+        <button class="fle izq" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="fle der" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+
+      <div class="cat-aviso">
+        <p><b>Esto es solo una parte.</b> En el depósito hay más de dos mil artículos.
+        Pedinos el catálogo completo con la lista mayorista y te lo pasamos al toque.</p>
+        <a class="btn btn-rojo" href="https://wa.me/5491150147585?text=Hola%20Servitec%2C%20quiero%20el%20cat%C3%A1logo%20completo%20con%20precios%20mayoristas" target="_blank" rel="noopener">
+          Pedir el catálogo completo
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -979,7 +1000,7 @@
           <li><a href="#marcas">Marcas</a></li>
           <li><a href="#mayorista">Revendedores</a></li>
           <li><a href="#pordentro">Por dentro</a></li>
-          <li><a href="#rubros">Rubros</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </div>
@@ -1069,6 +1090,53 @@
     }, {threshold:.35});
     cintas.forEach(function(v){ ov.observe(v); });
   }
+
+  // El catalogo sale de catalogo.json, que se arma con el stock del deposito.
+  // Va sin precios a proposito: la lista mayorista se pide aparte.
+  (function(){
+    var pes = document.getElementById('pesRubros');
+    var riel = document.getElementById('rielCat');
+    if (!pes || !riel) return;
+
+    fetch('catalogo.json').then(function(r){ return r.json(); }).then(function(datos){
+      if (!datos || !datos.length) return;
+
+      function pintar(i){
+        riel.innerHTML = '';
+        datos[i].productos.forEach(function(p){
+          var a = document.createElement('article');
+          a.className = 'prod';
+          var img = document.createElement('img');
+          img.src = 'cat/' + p.f; img.alt = p.n; img.loading = 'lazy';
+          var txt = document.createElement('div');
+          txt.className = 'txt';
+          var b = document.createElement('b'); b.textContent = p.n;
+          var m = document.createElement('span'); m.textContent = p.m;
+          txt.appendChild(b); txt.appendChild(m);
+          a.appendChild(img); a.appendChild(txt);
+          riel.appendChild(a);
+        });
+        riel.scrollLeft = 0;
+        [].forEach.call(pes.children, function(b, n){
+          b.classList.toggle('on', n === i);
+          b.setAttribute('aria-selected', n === i ? 'true' : 'false');
+        });
+        riel.dispatchEvent(new Event('scroll'));
+      }
+
+      datos.forEach(function(g, i){
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = g.rubro; b.setAttribute('role','tab');
+        b.addEventListener('click', function(){ pintar(i); });
+        pes.appendChild(b);
+      });
+      pintar(0);
+    }).catch(function(){
+      // si no carga, la seccion no molesta: se esconde sola
+      var sec = document.getElementById('catalogo');
+      if (sec) sec.style.display = 'none';
+    });
+  })();
 
   // Carruseles: se arrastran con el dedo y, en la compu, con las flechas.
   document.querySelectorAll('.carru').forEach(function(c){
