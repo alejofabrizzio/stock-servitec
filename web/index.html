@@ -250,6 +250,23 @@
     html{scroll-behavior:auto;}
   }
 
+  /* ====== galeria de videos ====== */
+  .cintas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .cinta{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--neg2);
+         aspect-ratio:9/16;border:1px solid var(--linea);transition:.45s var(--ease);}
+  .cinta:hover{border-color:#3a3a44;transform:translateY(-4px);}
+  .cinta video,.cinta img.cartel{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .cinta video{opacity:0;transition:opacity .6s var(--ease);}
+  .cinta video.viendo{opacity:1;}
+  .cinta .velo{position:absolute;inset:0;z-index:2;
+     background:linear-gradient(180deg,rgba(10,10,11,.1) 0%,rgba(10,10,11,0) 38%,rgba(10,10,11,.82) 100%);}
+  .cinta .pie2{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:20px 20px 22px;}
+  .cinta .pie2 b{display:block;font-size:17.5px;font-weight:700;letter-spacing:-.02em;}
+  .cinta .pie2 span{display:block;font-size:13px;color:var(--txt2);margin-top:3px;}
+  .cinta .nro2{position:absolute;top:16px;left:18px;z-index:3;font-size:11px;font-weight:700;
+               letter-spacing:.16em;color:#fff;background:rgba(10,10,11,.6);backdrop-filter:blur(8px);
+               padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.18);}
+
   /* ====== los dos caminos ====== */
   .caminos{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:stretch;}
   .via{position:relative;border:1px solid var(--linea);border-radius:var(--radio);
@@ -361,6 +378,9 @@
     .contacto{grid-template-columns:1fr;gap:28px;}
     .caminos{grid-template-columns:1fr;}
     .fcols{grid-template-columns:1fr 1fr;gap:34px;}
+    .cintas{grid-template-columns:repeat(2,1fr);}
+    .links,.nav .btn{display:none;}
+    .burger{display:flex;}
   }
   @media(max-width:760px){
     body{font-size:16px;}
@@ -374,6 +394,11 @@
     .hero .pie div b{font-size:21px;}
     .via{padding:32px 26px;}
     .cab{margin-bottom:44px;}
+    .cintas{grid-template-columns:repeat(2,1fr);gap:10px;}
+    .cinta .pie2{padding:14px 14px 16px;}
+    .cinta .pie2 b{font-size:14.5px;}
+    .cinta .pie2 span{font-size:11.5px;}
+    .cinta .nro2{top:10px;left:10px;font-size:9.5px;padding:4px 9px;}
     .datos{grid-template-columns:1fr;}
     .fcols{grid-template-columns:1fr;gap:30px;}
     .cierre .in{padding:84px 0;}
@@ -393,6 +418,7 @@
     </a>
     <div class="links">
       <a href="#mayorista">Mayorista</a>
+      <a href="#pordentro">Por dentro</a>
       <a href="#rubros">Rubros</a>
       <a href="#marcas">Marcas</a>
       <a href="#minorista">SMG Shop</a>
@@ -410,6 +436,7 @@
 
 <div class="movil" id="movil">
   <a class="ml" href="#mayorista">Mayorista</a>
+  <a class="ml" href="#pordentro">Por dentro</a>
   <a class="ml" href="#rubros">Rubros</a>
   <a class="ml" href="#marcas">Marcas</a>
   <a class="ml" href="#minorista">SMG Shop</a>
@@ -487,6 +514,57 @@
       <div class="media rv">
         <img src="img/deposito.jpg" alt="Depósito mayorista de Servitec con herramientas WADFOW, KLD y Lüsqtoff en estanterías" loading="lazy">
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ASI TRABAJAMOS (video) ======================= -->
+<section id="pordentro" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cab rv">
+      <p class="eyebrow">Servitec por dentro</p>
+      <h2 class="tit">Así <span class="serif">trabajamos</span></h2>
+      <p class="lead">Depósito propio, mercadería entrando todas las semanas y reparto que sale
+      todos los días. Esto no es un catálogo prestado: es nuestro stock.</p>
+    </div>
+    <div class="cintas rv">
+
+      <figure class="cinta">
+        <img class="cartel" src="video/deposito-poster.jpg" alt="Pasillo del depósito de Servitec con estanterías llenas de pallets y cajas">
+        <video src="video/deposito.mp4" poster="video/deposito-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Recorrido por el depósito"></video>
+        <span class="velo"></span>
+        <span class="nro2">01</span>
+        <figcaption class="pie2"><b>El depósito</b><span>Estanterías llenas, stock propio en Morón</span></figcaption>
+      </figure>
+
+      <figure class="cinta">
+        <img class="cartel" src="video/despacho-poster.jpg" alt="Apilador cargando pallets de herramientas en la camioneta de reparto">
+        <video src="video/despacho.mp4" poster="video/despacho-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Carga de un pedido"></video>
+        <span class="velo"></span>
+        <span class="nro2">02</span>
+        <figcaption class="pie2"><b>Cargando pedidos</b><span>Pallets listos para salir</span></figcaption>
+      </figure>
+
+      <figure class="cinta">
+        <img class="cartel" src="video/camioneta-poster.jpg" alt="Camioneta de Servitec MG SRL cargada de mercadería">
+        <video src="video/camioneta.mp4" poster="video/camioneta-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Camioneta de reparto cargada"></video>
+        <span class="velo"></span>
+        <span class="nro2">03</span>
+        <figcaption class="pie2"><b>Reparto propio</b><span>Zona oeste y envíos a todo el país</span></figcaption>
+      </figure>
+
+      <figure class="cinta">
+        <img class="cartel" src="video/producto-poster.jpg" alt="Hidrolavadora en uso lavando un auto">
+        <video src="video/producto.mp4" poster="video/producto-poster.jpg"
+               muted loop playsinline preload="none" aria-label="Hidrolavadora trabajando"></video>
+        <span class="velo"></span>
+        <span class="nro2">04</span>
+        <figcaption class="pie2"><b>Herramienta probada</b><span>Lo que vendemos, funcionando</span></figcaption>
+      </figure>
+
     </div>
   </div>
 </section>
@@ -744,6 +822,28 @@
     items.forEach(function(el){ obs.observe(el); });
   } else {
     items.forEach(function(el){ el.classList.add('on'); });
+  }
+
+  // Los videos arrancan solos cuando entran en pantalla y se frenan al salir,
+  // asi no se descarga nada que el visitante no llegue a ver.
+  var cintas = document.querySelectorAll('.cinta video');
+  if (cintas.length && 'IntersectionObserver' in window){
+    cintas.forEach(function(v){
+      v.addEventListener('playing', function(){ v.classList.add('viendo'); });
+    });
+    var ov = new IntersectionObserver(function(ent){
+      ent.forEach(function(e){
+        var v = e.target;
+        if (e.isIntersecting){
+          if (v.preload === 'none') v.preload = 'auto';
+          var p = v.play();
+          if (p && p.catch) p.catch(function(){});
+        } else {
+          v.pause();
+        }
+      });
+    }, {threshold:.35});
+    cintas.forEach(function(v){ ov.observe(v); });
   }
 
   document.getElementById('anio').textContent = new Date().getFullYear();
