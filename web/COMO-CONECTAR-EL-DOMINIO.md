@@ -2,10 +2,10 @@
 
 Mientras el dominio no apunte a Vercel, las direcciones del sitio
 (canonical, Open Graph, sitemap y robots) apuntan a
-`https://stock-servitec-web.vercel.app`, para que Google pueda indexar.
+`https://servitecmg.vercel.app`, para que Google pueda indexar.
 
 **Cuando el dominio ya resuelva a Vercel**, hacer el reemplazo inverso en
-los 19 archivos: `https://stock-servitec-web.vercel.app` ->
+los 19 archivos: `https://servitecmg.vercel.app` ->
 `https://servitecmg.com.ar`. Vercel redirige solo la direccion vieja a la
 nueva, asi que no se pierde lo indexado.
 
