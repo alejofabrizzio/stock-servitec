@@ -116,3 +116,20 @@ reintentar por ahi antes que por NIC.ar.
 2. En el repo: reemplazar `https://servitecmg.vercel.app` por
    `https://servitecmg.com.ar` en los 20 archivos.
 3. Verificar que `ventas@servitecmg.com.ar` siga recibiendo.
+
+## El dia que el dominio funcione: que hacer con los links ya repartidos
+
+El link `servitecmg.vercel.app` va a quedar cargado en varios lados
+(Instagram, Facebook, la ficha de Google, los videos). **Ninguno se
+actualiza solo.** Para que nada quede roto:
+
+1. En Vercel, en el dominio `servitecmg.vercel.app`, poner **Redirect to
+   servitecmg.com.ar** (opcion "Redirect to Another Domain"). Con eso el
+   link viejo sigue andando siempre y manda al dominio nuevo, aunque no se
+   toque nada mas.
+2. Recien despues, y con calma, cambiar el texto del link en Instagram,
+   Facebook y la ficha de Google, para que se luzca el dominio propio.
+3. Regrabar los dos videos con `servitecmg.com.ar` en pantalla.
+
+El orden importa: primero la redireccion, despues los cambios. Asi en
+ningun momento hay un link muerto.
