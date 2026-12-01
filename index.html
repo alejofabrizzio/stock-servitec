@@ -1629,7 +1629,11 @@ const SIN_STOCK = new Set([
   // El rotomartillo IronX edicion especial: RP cuenta 9 y en el deposito no hay.
   // Alejo, 01/12/2026. Si en una carga vuelve a entrar en cantidad (unas 20 u),
   // sale de aca y se muestra con lo que diga el Excel.
-  'OM 440.RM-32PLUSSPECIAL'].map(x=>claveFoto(x)));
+  'OM 440.RM-32PLUSSPECIAL',
+  // Las dos bombas sumergibles Gamma de 550 W (3/4 HP), la plastica y la de
+  // acero: se muestran en cero hasta que entren de verdad. Mismo criterio que
+  // el IronX: recien cuando una carga traiga mas de 20 unidades. Alejo, 01/12/2026.
+  'GM G3206AR','GM 3201'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
