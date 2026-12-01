@@ -1633,7 +1633,11 @@ const SIN_STOCK = new Set([
   // Las dos bombas sumergibles Gamma de 550 W (3/4 HP), la plastica y la de
   // acero: se muestran en cero hasta que entren de verdad. Mismo criterio que
   // el IronX: recien cuando una carga traiga mas de 20 unidades. Alejo, 01/12/2026.
-  'GM G3206AR','GM 3201'].map(x=>claveFoto(x)));
+  'GM G3206AR','GM 3201',
+  // La hidrolavadora Pro Wash 1500 y la plataforma de carga rodante de Gamma:
+  // RP cuenta 4 de cada una y en el deposito no hay. Mismo criterio, vuelven
+  // cuando una carga traiga mas de 20 unidades. Alejo, 01/12/2026.
+  'GM G2516AR','GM G303AR'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
