@@ -54,3 +54,16 @@ Si alguna vez se llega a esa zona, lo único que hay que cambiar es
 `A @ -> 216.198.79.1` y `CNAME www -> 7a3abd53192eb013.vercel-dns-017.com.`,
 sin tocar MX, `mail`, `mx1`, el TXT del SPF ni el DKIM: de eso depende el
 correo de la empresa.
+
+## Google
+
+El dominio está dado de alta en Search Console como propiedad de dominio
+(`sc-domain:servitecmg.online`, cuenta fabrizzioalejoo@gmail.com), verificado
+con un registro TXT en la zona:
+
+| Tipo | Nombre            | Contenido                                 |
+|------|-------------------|-------------------------------------------|
+| TXT  | servitecmg.online | google-site-verification=xuXROp1ERQT16... |
+
+**Ese TXT no se borra**: si se va, Google pierde la verificación. El sitemap
+`https://servitecmg.online/sitemap.xml` ya quedó enviado.
