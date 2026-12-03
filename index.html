@@ -1735,7 +1735,9 @@ function pintarNovedades(todos){
     const k=claveFoto(p.sku), a=porSku[k];
     if(!a || (p.stock||0)>(a.stock||0)) porSku[k]=p;
   });
-  const items=NOVEDADES.map(s=>porSku[claveFoto(s)]).filter(Boolean);
+  // Solo los que tienen stock: un SKU puede quedar en la lista y aparecer solo
+  // cuando entre la mercaderia, pero no se muestra nada en cero.
+  const items=NOVEDADES.map(s=>porSku[claveFoto(s)]).filter(p=>p && (p.stock||0)>0);
   if(!items.length){ caja.style.display='none'; return; }
   caja.style.display='block';
   fila.innerHTML=items.map(p=>{
