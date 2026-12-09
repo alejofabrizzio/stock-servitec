@@ -1630,7 +1630,11 @@ const SIN_STOCK = new Set([
   'GM G2516AR','GM G303AR',
   // La bomba periferica 1/2 HP Select de Gamma: RP cuenta 10 y no hay ninguna.
   // Mismo criterio, vuelve con mas de 20 unidades. Alejo, 01/12/2026.
-  'GM G2783AR'].map(x=>claveFoto(x)));
+  'GM G2783AR',
+  // La cortadora de cesped electrica LCO1203-8B: RP cuenta 5 y en el deposito
+  // no hay. Alejo, 09/12/2026. Vuelve cuando una carga la traiga de nuevo
+  // (mas de 5 unidades, que es el aviso general del cargador).
+  'LCO1203-8B'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
