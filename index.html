@@ -1634,7 +1634,10 @@ const SIN_STOCK = new Set([
   // La cortadora de cesped electrica LCO1203-8B: RP cuenta 5 y en el deposito
   // no hay. Alejo, 09/12/2026. Vuelve cuando una carga la traiga de nuevo
   // (mas de 5 unidades, que es el aviso general del cargador).
-  'LCO1203-8B'].map(x=>claveFoto(x)));
+  'LCO1203-8B',
+  // La pistola de pintar a gravedad 600 cc de Wadfow: RP cuenta 1 y no hay.
+  // Alejo, 09/12/2026. Mismo criterio: vuelve con mas de 5 unidades.
+  'WDFWGA1504'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
