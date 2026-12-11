@@ -684,7 +684,6 @@
       <button data-ir="inicio">Inicio</button>
       <button data-ir="catalogo">Catálogo</button>
       <button data-ir="marcas" id="btnMarcas" aria-expanded="false">Marcas ▾</button>
-      <button data-ir="temporada">Artículos de temporada</button>
       <button data-ir="liquidacion">Liquidación</button>
       <button data-ir="circulares">Circulares</button>
       <div class="hd-lineas" id="hdLineas" hidden></div>
@@ -1219,27 +1218,8 @@ const NOVEDADES = [
 const CIRCULAR_TEMP = {
   titulo: 'Circular temporada',
   bajada: 'Jardinería · Riego · Bombas de agua · Hidrolavadoras · Generadores · Outdoor',
-  grupos: [
-    ['Jardinería', ['TCL224-8','COL550-8','LD52-7','OM 471.CDS-52','OM 023.EDBAT-20','GM G1844AR','WDFWHPS3061','11002-B',
-                    'OM 624.BME-300','TRP2123238','SPL2400-8','PROM-52GC','KCEAP20P',
-                    'RLD52R47PRO','OM 023.DN-52M','EMTEPSR630101','WDFWPR2301','LS26-7',
-                    'GM G1850AR','OM 624.BME-500','GM G3079AR','LPACK002-8','LQEMS382',
-                    'OM 440.CCBAT-20','CHL400-8','KLDDE55','OM 624.SE-2400','SAL600-8',
-                    'LD5500-8B','LCO1203-8B']],
-    // El enrollador de manguera EMTOP es el de 40 metros: es el que hay mucho.
-    ['Riego y pulverización', ['EMTEHHR40122','EMTEHHR20124','LJ-F40','FMOL20-8','FL2-8B']],
-    ['Bombas de agua', ['LQS158.5-7','GM G2785AR','BXWPSIQB60','OM 309.QB-601/2HP','GM 3193',
-                        'GM G2783AR','GM G2779AR','CPM158','LSP-750','GM G3445AR','GM G3446AR']],
-    ['Hidrolavadoras y aspiradoras', ['GM G2517AR','GM G2516AR','LAPL3,6-8BK','HL1800-8',
-                        'HL2100-9','OM 123.VP-13','WDFWLV202014','OM 123.VPH-450',
-                        'WDFWLV0801','OM 123.VPBAT-22','OM 123.AMBATP-LI']],
-    // Van todos los que haya: de un generador tener entre 4 y 10 ya es mucho.
-    ['Generadores', ['KGE/3000M','OM 175.EP-7000','KLDGAE10KVA','OM 175.EP-3500ES','GP8000']],
-    ['Pileta y pintura', ['ACP4-8','LQ-IONSOL','DFL9-8','WDFWCB3H13','WDFWCB3H23','LLINT20-8']],
-    ['Outdoor y camping', ['TL1-9NJ','TL1-9RP','TL1-9C','TL1-9B3E','TL1-9N3E','TL1-9R',
-                        'LOD025','LOD003','LOD035','CAL2-8','KLDCE24','MATLA-9','MATLV-9',
-                        'OM 602.BAG-1','OM 602.BAG-3']],
-  ],
+  // Alejo la saco el 11/12/2026. La lista anterior quedo en el historial de git.
+  grupos: []
 };
 
 // --- Fotos de producto (Supabase Storage) -----------------------------
