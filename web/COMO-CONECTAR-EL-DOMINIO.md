@@ -67,3 +67,23 @@ con un registro TXT en la zona:
 
 **Ese TXT no se borra**: si se va, Google pierde la verificación. El sitemap
 `https://servitecmg.online/sitemap.xml` ya quedó enviado.
+
+## Por qué `servitecmg.online/admin/` daba 404 (13/12/2026)
+
+**No estaba roto: son dos proyectos de Vercel distintos sobre el mismo repo.**
+
+| Proyecto | Qué carpeta sirve | Dominio |
+|---|---|---|
+| **`servitecmg`** | **`web/`** (esta carpeta) | **servitecmg.online** |
+| **`stock-servitec`** | la **raíz** del repo | stock-servitec.vercel.app |
+
+El admin —el generador de flyers y el panel de prospección— vive en `admin/`
+de la **raíz**, o sea en el proyecto `stock-servitec`. Desde `servitecmg.online`
+nunca se vio, porque ahí la raíz es `web/` y `web/admin/` no existía.
+
+**Se arregló con un atajo**, no mudando el admin: `web/admin/prospeccion/` y
+`web/admin/marketing/` son dos páginas que redirigen a `stock-servitec.vercel.app`.
+Llevan `noindex` para que no entren en Google.
+
+**Si se agrega una sección nueva al admin**, hay que crear su atajo acá también,
+o entrar directo por `stock-servitec.vercel.app/admin/<seccion>/`.
