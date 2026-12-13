@@ -1,0 +1,166 @@
+{
+ "actualizado": "13/12/2026 13:38",
+ "topes": {
+  "whatsapp": 12,
+  "instagram": 12,
+  "mail": 12,
+  "revendedores": 7,
+  "vacamuerta": 5,
+  "total_dia": 36
+ },
+ "misiones": {
+  "revendedores": {
+   "nombre": "Revendedores y ferreterias",
+   "cupo": 7,
+   "total": 223,
+   "hecho": 17,
+   "faltan": 206,
+   "proximos": [
+    {
+     "nombre": "Electrica Vergara",
+     "donde": "Moron",
+     "por_que": "Ferreteria grande de Moron centro, muy buenas resenas por precio y stock. No tiene web ni redes"
+    },
+    {
+     "nombre": "Ferreteria Total",
+     "donde": "Moron",
+     "por_que": "Sobre Rivadavia, arteria comercial. Buen candidato para arrancar con un surtido chico de Lusqto"
+    },
+    {
+     "nombre": "Casa Freddi Materiales de Construccion y Ferreteria",
+     "donde": "Moron",
+     "por_que": "Corralon con ferreteria: compra hidrolavadoras, amoladoras y herramienta de obra. Muy cerca del"
+    },
+    {
+     "nombre": "Ferreteria Dis-Fer",
+     "donde": "Moron",
+     "por_que": "Local nuevo en Moron centro, rubro herramientas. Al estar arrancando necesita proveedor con ent"
+    },
+    {
+     "nombre": "Ferreteria Mendoza",
+     "donde": "Moron",
+     "por_que": "Misma cuadra que Il Nonno, zona con movimiento ferretero."
+    },
+    {
+     "nombre": "Ferreteria \"Haedo\"",
+     "donde": "Haedo",
+     "por_que": "Ferreteria de barrio en Haedo, a minutos del local."
+    },
+    {
+     "nombre": "LOS CUNA2 - Materiales para la Construccion",
+     "donde": "Castelar",
+     "por_que": "Corralon sobre avenida: hidrolavadoras, mezcladoras y herramienta de obra."
+    },
+    {
+     "nombre": "19 de Abril Ferreteria",
+     "donde": "Castelar",
+     "por_que": "72 opiniones con 4,5: ferreteria consolidada de Castelar."
+    },
+    {
+     "nombre": "FERRETERIA ASUNCION III",
+     "donde": "Castelar",
+     "por_que": "El \"III\" indica tres sucursales: comprador de volumen."
+    },
+    {
+     "nombre": "Ferreteria Santa Rosa - Hagalo Usted Mismo",
+     "donde": "Ituzaingo",
+     "por_que": "337 opiniones: mucho trafico. Formato \"hagalo usted mismo\", ideal para herramienta a bateria."
+    },
+    {
+     "nombre": "Franco Materiales",
+     "donde": "Ituzaingo",
+     "por_que": "Corralon grande (478 opiniones). Le sirven hidrolavadoras y herramienta de obra."
+    },
+    {
+     "nombre": "FERRETERIA ZINA",
+     "donde": "Hurlingham",
+     "por_que": "Abre hasta las 20: horario largo, mucha venta al publico."
+    }
+   ]
+  },
+  "vacamuerta": {
+   "nombre": "Vaca Muerta",
+   "cupo": 5,
+   "total": 65,
+   "hecho": 19,
+   "faltan": 46,
+   "proximos": [
+    {
+     "nombre": "Corralon Pitty - La Meseta",
+     "donde": "Añelo",
+     "por_que": "Segunda boca del mismo"
+    },
+    {
+     "nombre": "HierroMet",
+     "donde": "Rincon de los Sauces",
+     "por_que": "Mayorista de hierro. SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "Larraval Construcciones",
+     "donde": "Rincon de los Sauces",
+     "por_que": "Celular (15). Ojo: prefijo 03572 es Cordoba, verificar"
+    },
+    {
+     "nombre": "Soluciones y Servicios Petroleros",
+     "donde": "Neuquen (PIN Oeste)",
+     "por_que": "SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "PLP Servicios SRL",
+     "donde": "Neuquen (P. Ind. Base 1)",
+     "por_que": "95 resenas: mediana"
+    },
+    {
+     "nombre": "Metalurgica Neuquen",
+     "donde": "Neuquen (Gdor. Anaya 846)",
+     "por_que": "Caldereria: amoladora y sensitiva todo el dia"
+    },
+    {
+     "nombre": "Metalurgica Martin SRL",
+     "donde": "Neuquen (Nordenstrom 670)",
+     "por_que": "Chica"
+    },
+    {
+     "nombre": "Metalurgica Muñoz",
+     "donde": "Neuquen (El Arroz y El Lino)",
+     "por_que": ""
+    },
+    {
+     "nombre": "Metalurgica El Santa",
+     "donde": "Cutral Co (Av. Cordoba 745)",
+     "por_que": "SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "El Pampeano SRL",
+     "donde": "Cutral Co (Gdor. Elordi 331)",
+     "por_que": "SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "Herreria JLH",
+     "donde": "Centenario (Los Onas)",
+     "por_que": "Herreria chica"
+    },
+    {
+     "nombre": "Herreria ML",
+     "donde": "Centenario (Arsenio Burd 136)",
+     "por_que": "Chica"
+    }
+   ]
+  }
+ },
+ "total_contactados": 36,
+ "total_cartera": 288,
+ "clientes": [
+  "Ferreteria Del Valle (Santiago del Estero)"
+ ],
+ "alertas": [
+  {
+   "tipo": "mail",
+   "texto": "Hubo rebotes por spam: se rota el texto y el que rebota pasa a WhatsApp."
+  },
+  {
+   "tipo": "facebook",
+   "texto": "Facebook suspendido, en apelacion. No se manda por ahi."
+  }
+ ]
+}
