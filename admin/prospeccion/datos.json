@@ -1,5 +1,5 @@
 {
- "actualizado": "13/12/2026 13:38",
+ "actualizado": "14/12/2026 09:48",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -13,8 +13,8 @@
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
    "total": 223,
-   "hecho": 17,
-   "faltan": 206,
+   "hecho": 31,
+   "faltan": 192,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -81,15 +81,10 @@
   "vacamuerta": {
    "nombre": "Vaca Muerta",
    "cupo": 5,
-   "total": 65,
-   "hecho": 19,
-   "faltan": 46,
+   "total": 78,
+   "hecho": 36,
+   "faltan": 42,
    "proximos": [
-    {
-     "nombre": "Corralon Pitty - La Meseta",
-     "donde": "Añelo",
-     "por_que": "Segunda boca del mismo"
-    },
     {
      "nombre": "HierroMet",
      "donde": "Rincon de los Sauces",
@@ -126,11 +121,6 @@
      "por_que": ""
     },
     {
-     "nombre": "Metalurgica El Santa",
-     "donde": "Cutral Co (Av. Cordoba 745)",
-     "por_que": "SIN TELEFONO en la ficha"
-    },
-    {
      "nombre": "El Pampeano SRL",
      "donde": "Cutral Co (Gdor. Elordi 331)",
      "por_que": "SIN TELEFONO en la ficha"
@@ -144,12 +134,22 @@
      "nombre": "Herreria ML",
      "donde": "Centenario (Arsenio Burd 136)",
      "por_que": "Chica"
+    },
+    {
+     "nombre": "Metal Works",
+     "donde": "Centenario (R. Guiraldes 928)",
+     "por_que": "Chica"
+    },
+    {
+     "nombre": "Patagonia 360",
+     "donde": "Centenario (Jujuy 1255)",
+     "por_que": "Chica"
     }
    ]
   }
  },
- "total_contactados": 36,
- "total_cartera": 288,
+ "total_contactados": 67,
+ "total_cartera": 301,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
