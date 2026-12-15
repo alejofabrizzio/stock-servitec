@@ -1655,7 +1655,10 @@ const SIN_STOCK = new Set([
   'LCO1203-8B',
   // La pistola de pintar a gravedad 600 cc de Wadfow: RP cuenta 1 y no hay.
   // Alejo, 09/12/2026. Mismo criterio: vuelve con mas de 5 unidades.
-  'WDFWGA1504'].map(x=>claveFoto(x)));
+  'WDFWGA1504',
+  // El inflador portatil Omaha y el nivel laser de 6 lineas de KLD: Alejo ya
+  // los vendio y RP los sigue contando (2 y 12). Alejo, 15/12/2026.
+  'OM 625.IP-7','KLDNL05'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
