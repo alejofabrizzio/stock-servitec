@@ -1,5 +1,5 @@
 {
- "actualizado": "14/12/2026 10:32",
+ "actualizado": "14/12/2026 22:33",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -13,8 +13,8 @@
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
    "total": 223,
-   "hecho": 34,
-   "faltan": 189,
+   "hecho": 42,
+   "faltan": 181,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -82,8 +82,8 @@
    "nombre": "Vaca Muerta",
    "cupo": 5,
    "total": 78,
-   "hecho": 36,
-   "faltan": 42,
+   "hecho": 47,
+   "faltan": 31,
    "proximos": [
     {
      "nombre": "HierroMet",
@@ -91,29 +91,9 @@
      "por_que": "Mayorista de hierro. SIN TELEFONO en la ficha"
     },
     {
-     "nombre": "Larraval Construcciones",
-     "donde": "Rincon de los Sauces",
-     "por_que": "Celular (15). Ojo: prefijo 03572 es Cordoba, verificar"
-    },
-    {
      "nombre": "Soluciones y Servicios Petroleros",
      "donde": "Neuquen (PIN Oeste)",
      "por_que": "SIN TELEFONO en la ficha"
-    },
-    {
-     "nombre": "PLP Servicios SRL",
-     "donde": "Neuquen (P. Ind. Base 1)",
-     "por_que": "95 resenas: mediana"
-    },
-    {
-     "nombre": "Metalurgica Neuquen",
-     "donde": "Neuquen (Gdor. Anaya 846)",
-     "por_que": "Caldereria: amoladora y sensitiva todo el dia"
-    },
-    {
-     "nombre": "Metalurgica Martin SRL",
-     "donde": "Neuquen (Nordenstrom 670)",
-     "por_que": "Chica"
     },
     {
      "nombre": "Metalurgica Muñoz",
@@ -136,19 +116,39 @@
      "por_que": "Chica"
     },
     {
-     "nombre": "Metal Works",
-     "donde": "Centenario (R. Guiraldes 928)",
+     "nombre": "Herreria y cuchillos Fontana",
+     "donde": "Centenario (Cordoba)",
+     "por_que": "Muy chica"
+    },
+    {
+     "nombre": "Metalurgica Vortice",
+     "donde": "Zona oeste (Bogado 3232)",
      "por_que": "Chica"
     },
     {
-     "nombre": "Patagonia 360",
-     "donde": "Centenario (Jujuy 1255)",
-     "por_que": "Chica"
+     "nombre": "Herreria Ituzaingo",
+     "donde": "Ituzaingo (Famatina 1780)",
+     "por_que": "**CELULAR (15)**. Ituzaingo, al lado de Moron"
+    },
+    {
+     "nombre": "Herreria Olivera",
+     "donde": "Zona oeste (D. Olivera 2127)",
+     "por_que": "74 resenas con 4.9: la mejor del oeste"
+    },
+    {
+     "nombre": "La Herreria Del Oeste",
+     "donde": "Zona oeste (San Isidro 698)",
+     "por_que": "SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "Herreria Industrial",
+     "donde": "Zona oeste (Santos Dumont 948)",
+     "por_que": "CELULAR"
     }
    ]
   }
  },
- "total_contactados": 70,
+ "total_contactados": 89,
  "total_cartera": 301,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
