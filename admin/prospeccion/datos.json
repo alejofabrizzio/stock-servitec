@@ -1,5 +1,5 @@
 {
- "actualizado": "14/12/2026 22:33",
+ "actualizado": "15/12/2026 08:57",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,9 +12,9 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 223,
-   "hecho": 42,
-   "faltan": 181,
+   "total": 323,
+   "hecho": 58,
+   "faltan": 265,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -82,8 +82,8 @@
    "nombre": "Vaca Muerta",
    "cupo": 5,
    "total": 78,
-   "hecho": 47,
-   "faltan": 31,
+   "hecho": 67,
+   "faltan": 11,
    "proximos": [
     {
      "nombre": "HierroMet",
@@ -106,50 +106,45 @@
      "por_que": "SIN TELEFONO en la ficha"
     },
     {
-     "nombre": "Herreria JLH",
-     "donde": "Centenario (Los Onas)",
-     "por_que": "Herreria chica"
-    },
-    {
-     "nombre": "Herreria ML",
-     "donde": "Centenario (Arsenio Burd 136)",
-     "por_que": "Chica"
-    },
-    {
-     "nombre": "Herreria y cuchillos Fontana",
-     "donde": "Centenario (Cordoba)",
-     "por_que": "Muy chica"
-    },
-    {
-     "nombre": "Metalurgica Vortice",
-     "donde": "Zona oeste (Bogado 3232)",
-     "por_que": "Chica"
-    },
-    {
-     "nombre": "Herreria Ituzaingo",
-     "donde": "Ituzaingo (Famatina 1780)",
-     "por_que": "**CELULAR (15)**. Ituzaingo, al lado de Moron"
-    },
-    {
-     "nombre": "Herreria Olivera",
-     "donde": "Zona oeste (D. Olivera 2127)",
-     "por_que": "74 resenas con 4.9: la mejor del oeste"
-    },
-    {
      "nombre": "La Herreria Del Oeste",
      "donde": "Zona oeste (San Isidro 698)",
      "por_que": "SIN TELEFONO en la ficha"
     },
     {
-     "nombre": "Herreria Industrial",
-     "donde": "Zona oeste (Santos Dumont 948)",
-     "por_que": "CELULAR"
+     "nombre": "Cintolo Hnos Metalurgica SAIC",
+     "donde": "Zona oeste (Brandsen 1165)",
+     "por_que": "SAIC: puede ser grande. Prioridad baja"
+    },
+    {
+     "nombre": "Teby SRL",
+     "donde": "Zona oeste (Tres Arroyos 962)",
+     "por_que": "Fabricante de tableros y racks"
+    },
+    {
+     "nombre": "Metalurgica Viparr",
+     "donde": "San Justo (Rincon 3648)",
+     "por_que": "98 resenas: mediana/grande"
+    },
+    {
+     "nombre": "Torneria Mecina",
+     "donde": "Plaza Huincul (A. Rivadulla 955)",
+     "por_que": "SIN TELEFONO en la ficha"
+    },
+    {
+     "nombre": "Torneria San Jose SRL",
+     "donde": "Catriel, Rio Negro (Rawson 354)",
+     "por_que": "Catriel es cuenca petrolera. Unica metalurgica del pueblo con resenas"
+    },
+    {
+     "nombre": "Herreria Tomas",
+     "donde": "Catriel, Rio Negro",
+     "por_que": "SIN TELEFONO en la ficha"
     }
    ]
   }
  },
- "total_contactados": 89,
- "total_cartera": 301,
+ "total_contactados": 125,
+ "total_cartera": 401,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
