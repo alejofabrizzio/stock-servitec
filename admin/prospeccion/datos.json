@@ -1,5 +1,5 @@
 {
- "actualizado": "16/12/2026 09:26",
+ "actualizado": "16/12/2026 10:00",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,8 +12,8 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 323,
-   "hecho": 78,
+   "total": 330,
+   "hecho": 85,
    "faltan": 245,
    "proximos": [
     {
@@ -81,8 +81,8 @@
   "vacamuerta": {
    "nombre": "Vaca Muerta",
    "cupo": 5,
-   "total": 78,
-   "hecho": 67,
+   "total": 88,
+   "hecho": 77,
    "faltan": 11,
    "proximos": [
     {
@@ -143,8 +143,8 @@
    ]
   }
  },
- "total_contactados": 145,
- "total_cartera": 401,
+ "total_contactados": 162,
+ "total_cartera": 418,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
