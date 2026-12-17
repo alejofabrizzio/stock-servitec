@@ -1,5 +1,5 @@
 {
- "actualizado": "16/12/2026 15:36",
+ "actualizado": "17/12/2026 09:41",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,8 +12,8 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 330,
-   "hecho": 85,
+   "total": 345,
+   "hecho": 100,
    "faltan": 245,
    "proximos": [
     {
@@ -143,8 +143,8 @@
    ]
   }
  },
- "total_contactados": 162,
- "total_cartera": 418,
+ "total_contactados": 177,
+ "total_cartera": 433,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
