@@ -1,5 +1,5 @@
 {
- "actualizado": "17/12/2026 09:41",
+ "actualizado": "17/12/2026 10:18",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,9 +12,9 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 345,
-   "hecho": 100,
-   "faltan": 245,
+   "total": 352,
+   "hecho": 118,
+   "faltan": 234,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -81,9 +81,9 @@
   "vacamuerta": {
    "nombre": "Vaca Muerta",
    "cupo": 5,
-   "total": 88,
-   "hecho": 77,
-   "faltan": 11,
+   "total": 92,
+   "hecho": 87,
+   "faltan": 5,
    "proximos": [
     {
      "nombre": "HierroMet",
@@ -96,44 +96,14 @@
      "por_que": "SIN TELEFONO en la ficha"
     },
     {
-     "nombre": "Metalurgica Muñoz",
-     "donde": "Neuquen (El Arroz y El Lino)",
-     "por_que": ""
-    },
-    {
-     "nombre": "El Pampeano SRL",
-     "donde": "Cutral Co (Gdor. Elordi 331)",
-     "por_que": "SIN TELEFONO en la ficha"
-    },
-    {
      "nombre": "La Herreria Del Oeste",
      "donde": "Zona oeste (San Isidro 698)",
      "por_que": "SIN TELEFONO en la ficha"
     },
     {
-     "nombre": "Cintolo Hnos Metalurgica SAIC",
-     "donde": "Zona oeste (Brandsen 1165)",
-     "por_que": "SAIC: puede ser grande. Prioridad baja"
-    },
-    {
-     "nombre": "Teby SRL",
-     "donde": "Zona oeste (Tres Arroyos 962)",
-     "por_que": "Fabricante de tableros y racks"
-    },
-    {
-     "nombre": "Metalurgica Viparr",
-     "donde": "San Justo (Rincon 3648)",
-     "por_que": "98 resenas: mediana/grande"
-    },
-    {
      "nombre": "Torneria Mecina",
      "donde": "Plaza Huincul (A. Rivadulla 955)",
      "por_que": "SIN TELEFONO en la ficha"
-    },
-    {
-     "nombre": "Torneria San Jose SRL",
-     "donde": "Catriel, Rio Negro (Rawson 354)",
-     "por_que": "Catriel es cuenca petrolera. Unica metalurgica del pueblo con resenas"
     },
     {
      "nombre": "Herreria Tomas",
@@ -143,8 +113,8 @@
    ]
   }
  },
- "total_contactados": 177,
- "total_cartera": 433,
+ "total_contactados": 205,
+ "total_cartera": 444,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
