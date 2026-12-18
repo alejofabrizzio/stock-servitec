@@ -1,5 +1,5 @@
 {
- "actualizado": "17/12/2026 15:32",
+ "actualizado": "18/12/2026 08:45",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,9 +12,9 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 352,
-   "hecho": 118,
-   "faltan": 234,
+   "total": 359,
+   "hecho": 135,
+   "faltan": 224,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -81,8 +81,8 @@
   "vacamuerta": {
    "nombre": "Vaca Muerta",
    "cupo": 5,
-   "total": 92,
-   "hecho": 87,
+   "total": 100,
+   "hecho": 95,
    "faltan": 5,
    "proximos": [
     {
@@ -113,8 +113,8 @@
    ]
   }
  },
- "total_contactados": 205,
- "total_cartera": 444,
+ "total_contactados": 230,
+ "total_cartera": 459,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
