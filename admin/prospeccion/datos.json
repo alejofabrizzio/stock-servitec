@@ -1,5 +1,5 @@
 {
- "actualizado": "18/12/2026 08:45",
+ "actualizado": "18/12/2026 09:53",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -12,9 +12,9 @@
   "revendedores": {
    "nombre": "Revendedores y ferreterias",
    "cupo": 7,
-   "total": 359,
-   "hecho": 135,
-   "faltan": 224,
+   "total": 447,
+   "hecho": 139,
+   "faltan": 308,
    "proximos": [
     {
      "nombre": "Electrica Vergara",
@@ -113,8 +113,8 @@
    ]
   }
  },
- "total_contactados": 230,
- "total_cartera": 459,
+ "total_contactados": 234,
+ "total_cartera": 547,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
