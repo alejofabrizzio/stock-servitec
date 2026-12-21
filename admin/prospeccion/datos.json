@@ -1,5 +1,5 @@
 {
- "actualizado": "21/12/2026 10:33",
+ "actualizado": "21/12/2026 11:32",
  "topes": {
   "whatsapp": 12,
   "instagram": 12,
@@ -81,8 +81,8 @@
   "vacamuerta": {
    "nombre": "Vaca Muerta",
    "cupo": 5,
-   "total": 106,
-   "hecho": 104,
+   "total": 105,
+   "hecho": 103,
    "faltan": 2,
    "proximos": [
     {
@@ -98,8 +98,8 @@
    ]
   }
  },
- "total_contactados": 255,
- "total_cartera": 553,
+ "total_contactados": 254,
+ "total_cartera": 552,
  "clientes": [
   "Ferreteria Del Valle (Santiago del Estero)"
  ],
