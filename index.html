@@ -885,7 +885,7 @@
         sopladoras, pulverizadoras y tijeras de poda.</li>
         <li><b>Construcción:</b> demoledores, hormigoneras, vibradores de hormigón, cortadoras de
         cerámica, compactadoras y andamios.</li>
-        <li><b>Taller y máquinas de banco:</b> compresores, llaves de impacto, criques y gatos
+        <li><b>Taller:</b> compresores, llaves de impacto, criques y gatos
         hidráulicos, morsas, esmeriles y bancos de trabajo.</li>
         <li><b>Hidrolavadoras, aspiradoras, bombas de agua y generadores.</b></li>
         <li><b>Herramientas manuales:</b> llaves, juegos de tubos, alicates, pinzas, martillos y
@@ -997,14 +997,20 @@ const CATEGORIAS = [
   // Primera de todas: un combo trae varias herramientas y si no se atrapa aca
   // lo termina clasificando la primera que aparezca en la descripcion.
   ['Combos', /^(\(oferta\)\s*)?combo\b|pack constructor|pack hogar|herramientas a bateria - pack/],
-  ['Taller y máquinas de banco', /llave de impacto|llave impacto|llave de imp\b|#[^#]*\bshk-?\d|gabinete(?! porta)|kit de herramientas neumatica|juego de herramientas neumatica|expansor\b|chapista/],
+  ['Taller', /llave de impacto|llave impacto|llave de imp\b|#[^#]*\bshk-?\d|gabinete(?! porta)|kit de herramientas neumatica|juego de herramientas neumatica|expansor\b|chapista/],
   ['Termofusoras', /termofusora|termofusion/],
-  ['Cortadoras sensitivas', /sensitiva|tronzadora/],
+  // Alejo, 25/12/2026: todo lo que sea prensa va en manuales (sargentos, tipo F,
+  // esquineras, la prensa plana para taladro). Las hidraulicas de 12/20 T son de
+  // taller y se quedan ahi. Va antes de Maquinas de banco por "taladro de banco".
+  ['Herramientas manuales', /sargento|prensa(?! hidraulica)/],
+  // Alejo, 25/12/2026: seccion propia para las maquinas fijas: sensitivas,
+  // taladros y amoladoras de banco, tornos, cepilladoras, sierras de mesa y sin fin.
+  ['Máquinas de banco', /^(?!(\(oferta\) *)?disco).*(sensitiva|tronzadora)|(taladro|amoladora|cepillo|cepilladora|sierra|sierra circular|caladora|esmeril|lijadora) de (banco|mesa|pie)|sierra (circular )?de mesa|sierra sin ?fin|(?<!mini )\btorno\b|mini torno para metal|cepilladora|garlopa|maquina combinada|combinada \d+ (operaciones|funciones)|amoladora combinada|lijadora de banda (y disco|combinada)/],
   ['Pistolas de calor', /pistola de calor|pistola calor|decapador/],
   ['Porta herramientas', /^(\(oferta\)\s*)?(caja|cajon|bolso|mochila|valija|carro|banco|estante|organizador|porta|gabinete)[a-z\/ ]{0,14}(de |para |porta)?herr(amienta|\b)|^(\(oferta\)\s*)?(caja|cajon|bolso) (de |para )?herramienta/],
-  ['Taller y máquinas de banco', /cargador ?[-\/ ]? ?arrancador|arrancador|cargador (de )?bat|cargador mantenedor|cargador\/arrancador|booster/],
+  ['Taller', /cargador ?[-\/ ]? ?arrancador|arrancador|cargador (de )?bat|cargador mantenedor|cargador\/arrancador|booster/],
   // Antes de Outdoor, que se lleva cualquier "botella": el criquet botella es un gato.
-  ['Taller y máquinas de banco', /crique[a-z]* botella/],
+  ['Taller', /crique[a-z]* botella/],
   // "mochila" sola no: hay sopladores, fumigadoras y aspiradoras mochila.
   ['Outdoor y camping', /botella|vaso termico|taza termica|termo\b|matera|\bmate\b|pava|conservadora|carpa|bolsa de dormir|camping|cantimplora|silla plegable|reposera|mochila (de viaje|tactica|urbana)/],
   ['Construcción', /rotomartillo|roto ?martillo|demoledor|martillo (demoledor|electroneumatico|perforador|rotativo)|cortadora de ceramica|cortaceramica|cortadora de porcelanato|ventosa|vibronivelador|vibrador de hormigon|vibradora|motovibrador|hormigonera|mezcladora de hormigon|mezclador|revolvedora|placa compactadora|compactador|alisador|revocadora|acanaladora|llana/],
@@ -1049,7 +1055,7 @@ const CATEGORIAS = [
   ['Hidrolavadoras y aspiradoras', /hidrolav|aspirador|karcher|barredora|lustradora|limpiavidrio|limpiador|a vapor|alta presion/],
   ['Bombas de agua', /bomba|electrobomba|presurizador|termotanque|calefon|tanque de agua|flotante/],
   ['Generadores y energía', /generador|grupo electr|\bmotor\b|motobomba|motocompresor|\bups\b|estabilizador|inversor|panel solar/],
-  ['Taller y máquinas de banco', /morsa|prensa|\btorno\b|esmeril|banco de trabajo|de banco|aparejo|crique|gato hidraulic|gato de|\bcarro\b|guinche|malacate|tecle|camilla para mecanico|rampa para moto|plataforma de carga|expansor hidraulic|dobladora|cizalla|apilador|bandeja para pieza|zorra|transpaleta|mesa de trabajo|torqui/],
+  ['Taller', /morsa|prensa|\btorno\b|esmeril|banco de trabajo|de banco|aparejo|crique|gato hidraulic|gato de|\bcarro\b|guinche|malacate|tecle|camilla para mecanico|rampa para moto|plataforma de carga|expansor hidraulic|dobladora|cizalla|apilador|bandeja para pieza|zorra|transpaleta|mesa de trabajo|torqui/],
   ['Herramientas manuales', /llave|vaso\b|alicate|pinza|martillo|maza|destornillador|atornillador|formon|serrucho|lima\b|punzon|remachadora|arco de sierra|tenaza|cutter|trincheta|clavadora|engrampadora|grampa|clavo|tornillo|bulon|juego de|jgo|\bset\b|\bkit\b|combo|espatula|balde|pincel|rodillo|hacha|machete|barreta|extractor|terraja|macho de roscar|cortacano|tijera|regla\b/],
   ['Medición y nivelación', /nivel|escuadra|\bmetro\b|cinta metrica|calibre|distanciometro|laser|plomada|balanza|termometro|multimetro|tester|amperometrica|detector|manometro/],
   ['Escaleras y andamios', /escalera|andamio|caballete|tablon/],
@@ -1066,7 +1072,7 @@ const COLORES = {
   'Combos':'#e30713',
   'Pintura':'#8b3fa8',
   'Termofusoras':'#0e7fb3',
-  'Cortadoras sensitivas':'#b3255f',
+  'Máquinas de banco':'#b3255f',
   'Pistolas de calor':'#d2600a',
   'Porta herramientas':'#7a4a21',
   'Outdoor y camping':'#1f6b45',
@@ -1083,7 +1089,7 @@ const COLORES = {
   'Hidrolavadoras y aspiradoras':'#0b7ea8',
   'Bombas de agua':'#1256a0',
   'Generadores y energía':'#0f7b7b',
-  'Taller y máquinas de banco':'#3f48a0',
+  'Taller':'#3f48a0',
   'Herramientas manuales':'#b04a2a',
   'Medición y nivelación':'#5c7a12',
   'Escaleras y andamios':'#7a1f5c',
@@ -1165,7 +1171,7 @@ const SUBSECCIONES = {
     ['Consumibles',           new RegExp(_OF+_AC_CON)],
     ['Cargadores y baterías', new RegExp(_OF+'('+_AC_BAT+')')],
   ],
-  'Taller y máquinas de banco': [
+  'Taller': [
     // Lista curada por SKU (ver JGOTUBOS); la regex no matchea sola.
     ['Juegos de tubos', /$^/],
     ['Llaves de impacto', /llave de impacto|llave impacto|llave crique/],
@@ -1174,6 +1180,13 @@ const SUBSECCIONES = {
     ['Cargadores y arrancadores', /cargador|arrancador|booster/],
     ['Sets de herramientas', /\bset\b|\bkit\b|juego|jgo|\d+ ?(pz|pcs|piezas)/],
     ['Muebles y bancos', /mueble|banco|mesa|carro|gabinete|estante|organizador|apilador|zorra|transpaleta/],
+  ],
+  'Máquinas de banco': [
+    ['Sensitivas', /sensitiva|tronzadora/],
+    ['Taladros de banco', /taladro de banco/],
+    ['Amoladoras y esmeriles', /amoladora|esmeril/],
+    ['Tornos', /torno/],
+    ['Carpintería', /cepill|garlopa|sierra|caladora|combinada|lijadora/],
   ],
   'Construcción': [
     ['Ventosas', /ventosa/],
@@ -1202,7 +1215,7 @@ function subDe(p, seccionNombre){
   const defs = SUBSECCIONES[seccionNombre];
   if(!defs) return null;
   const sk_=(p.sku||'').toLowerCase().replace(/[^a-z0-9]/g,'');
-  if(seccionNombre==='Taller y máquinas de banco' && JGOTUBOS.has(sk_)) return 'Juegos de tubos';
+  if(seccionNombre==='Taller' && JGOTUBOS.has(sk_)) return 'Juegos de tubos';
   const t = normalizar(p.descripcion||'') + ' # ' + normalizar(p.sku||'');
   for(const [nombre,rx] of defs){ if(rx.test(t)) return nombre; }
   return null;
@@ -1277,7 +1290,7 @@ const JGOTUBOS = new Set(['SHL150-9','SHL108-7','OM 443.JBK-108','OM 443.JJB-108
 const BLACK_EXTRA = new Set(['RL30-9B','VNL150-9BK','KATL-9BK','BSPACK002-9','MDL1500-9','MDL1050-9','LQI1800-9','NV3L-9','NVL515-9','CCL600-9','SML2000-9','AITL32-9B','BSB1820-9','BSB1840-9'].map(x=>x.toLowerCase().replace(/[^a-z0-9]/g,'')));
 // Productos que van si o si en una seccion, aunque la descripcion diga otra cosa.
 const CAT_FORZADA = {};
-[['WDFWHS3210','Taller y máquinas de banco'],
+[['WDFWHS3210','Taller'],
  // Alejo, 13/12/2026: lo que entro en diciembre, cada cosa en su lugar.
  ['MDWIRONGA','Outdoor y camping'],
  ['KLDSET16','Soldadura'],
@@ -1294,9 +1307,6 @@ const CAT_FORZADA = {};
  ['LQC-70','Porta herramientas'],
  ['LQC-100','Porta herramientas'],
  ['WDFWWB2141','Porta herramientas'],
- // Las prensas planas para taladro de banco son un accesorio, no una morsa de banco.
- ['OM 281.VICE3','Accesorios y consumibles'],
- ['OM 281.VICE4','Accesorios y consumibles'],
  ['OM 471.MC-KIT2','Accesorios y consumibles'],
  ['OM 471.MC-KIT1','Accesorios y consumibles'],
  ['OM 625.IP-7','Outdoor y camping'],
@@ -1308,9 +1318,12 @@ const CAT_FORZADA = {};
  // Alejo, 25/12/2026: la pistola de pegamento 4 en 1 es un combo.
  ['WDFWGLS14014','Combos'],
  // El juego de 108 Orebro es el JBK-108 de Omaha en version Orebro: va en Taller.
- ['OM 443.JJB-108','Taller y máquinas de banco'],
+ ['OM 443.JJB-108','Taller'],
  // El cargador P20S va con las baterias, en Accesorios > Cargadores y baterias.
- ['WDFWFCP5184','Accesorios y consumibles']].forEach(([sku,cat])=>{
+ ['WDFWFCP5184','Accesorios y consumibles'],
+ // Las morsas planas para taladro de pie van con las prensas planas, en manuales.
+ ['TB-M3','Herramientas manuales'],
+ ['TB-M4','Herramientas manuales']].forEach(([sku,cat])=>{
   CAT_FORZADA[sku.toLowerCase().replace(/[^a-z0-9]/g,'')] = cat;
 });
 function categoriaDe(p){
@@ -1318,7 +1331,7 @@ function categoriaDe(p){
   if(p.cat){ p._cat=p.cat; return p._cat; }
   const sk_=(p.sku||'').toLowerCase().replace(/[^a-z0-9]/g,'');
   if(CAT_FORZADA[sk_]){ p._cat=CAT_FORZADA[sk_]; return p._cat; }
-  if(JGOTUBOS.has(sk_)){ p._cat='Taller y máquinas de banco'; return p._cat; }
+  if(JGOTUBOS.has(sk_)){ p._cat='Taller'; return p._cat; }
   if(BLACK_EXTRA.has(sk_)){ p._cat='Black Series LQ'; return p._cat; }
   const t = normalizar(p.descripcion||'') + ' # ' + normalizar(p.sku||'');
   for(const [nombre,rx] of CATEGORIAS){
@@ -1598,9 +1611,9 @@ document.querySelectorAll('.upload-section input[type=file]').forEach(input=>{
 
 // Productos cargados a mano (sin precio ni stock). Sobreviven a las cargas de Excel.
 const PRODUCTOS_MANUALES = [
-  { sku:'SHL150-9', descripcion:'SET 150 HERRAMIENTAS RACING LUSQTOFF', precio:0, stock:0, proveedor:'lusqtoff', cat:'Taller y máquinas de banco', consultar:true },
+  { sku:'SHL150-9', descripcion:'SET 150 HERRAMIENTAS RACING LUSQTOFF', precio:0, stock:0, proveedor:'lusqtoff', cat:'Taller', consultar:true },
   { sku:'GP2002', descripcion:'PINZA UNIVERSAL 8" GARDEN PLUS', precio:3700, stock:0, proveedor:'gardenplus', cat:'Herramientas manuales', consultar:true },
-  { sku:'GHL253-8', descripcion:'GABINETE CON HERRAMIENTAS 253 PIEZAS LUSQTOFF RACING', precio:0, stock:0, proveedor:'lusqtoff', cat:'Taller y máquinas de banco', consultar:true },
+  { sku:'GHL253-8', descripcion:'GABINETE CON HERRAMIENTAS 253 PIEZAS LUSQTOFF RACING', precio:0, stock:0, proveedor:'lusqtoff', cat:'Taller', consultar:true },
   // No esta en el Excel de RP: el codigo y la descripcion salen del sitio de Lusqtoff.
   { sku:'SHL9-7', descripcion:'SET 9 PIEZAS LUSQTOFF', precio:0, stock:0, proveedor:'lusqtoff', cat:'Herramientas manuales', consultar:true },
   // Herramientas manuales Lusqtoff que todavia no estan en RP. Codigo y
@@ -1614,7 +1627,7 @@ const PRODUCTOS_MANUALES = [
   // no se muestra en ningun lado.
   // Alejo, 22/12/2026: sin stock.
   { sku:'KGE/3000M', descripcion:'GENERADOR ELECTRICO MONOFASICO 3000W ARRANQUE MANUAL KONAN', precio:345745.95, stock:0, proveedor:'konan', cat:'Generadores y energía' },
-  { sku:'KLI0620BV', descripcion:'LLAVE DE IMPACTO 1/2\" A BATERIA 20V BRUSHLESS 650 Nm KONAN XPV', precio:233000, stock:13, proveedor:'konan', cat:'Taller y máquinas de banco' },
+  { sku:'KLI0620BV', descripcion:'LLAVE DE IMPACTO 1/2\" A BATERIA 20V BRUSHLESS 650 Nm KONAN XPV', precio:233000, stock:13, proveedor:'konan', cat:'Taller' },
   { sku:'KCEAP20P', descripcion:'CORTADORA DE CESPED A EXPLOSION 175 CC AUTOPROPULSADA KONAN', precio:0, stock:20, proveedor:'konan', cat:'Jardín y exterior', consultar:true },
 ];
 // SKU que no se muestran aunque vengan en el Excel (se filtran en cada carga).
@@ -1673,10 +1686,21 @@ const SIN_STOCK = new Set([
   // carga las traiga con mas de 5 unidades.
   'OM 174.LX-4071','KLDNL01','KLD431','LD52-7','KLDDE55',
   // La cortadora sensitiva 350 mm KLD. Alejo, 25/12/2026.
-  'KLDCS350PR'].map(x=>claveFoto(x)));
+  'KLDCS350PR',
+  // El rotomartillo 20V Wadfow, la sumergible XKS-500 y el carro multiuso
+  // de Gamma. Alejo, 25/12/2026.
+  'WDFWLM1516','GM 3193','GM G302AR',
+  // Los dos taladros percutores 650 W de Omaha. Alejo, 25/12/2026.
+  'OM 145.TP-650','OM TP-650',
+  // El taladro 20V EMTOP sin bateria y la bomba periferica Black+Decker.
+  'EMTECDL205581','BXWPSIQB60'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
+// Precios que puso Alejo a mano y pisan al del Excel (outlet, liquidaciones).
+const PRECIO_FIJO = {
+  'om145aa750': 30000, // amoladora angular 750 W Omaha, outlet. Alejo, 25/12/2026.
+};
 // Nombres que en el Excel vienen distinto de como se conoce el producto.
 const RENOMBRES = {
   'om023edbat20': 'BORDEADORA A BATERIA OMAHA',
@@ -1695,6 +1719,8 @@ const RENOMBRES = {
   'kldco100': '(OUTLET) COMPRESOR 100 LTS 3.0 HP BICILINDRICO KLD',
   'kldco150': '(OUTLET) COMPRESOR 150 LTS 3.0 HP BICILINDRICO KLD',
   'kldco50k': '(OUTLET) COMPRESOR 50 LTS 2.5 HP C/KIT KLD',
+  // Alejo, 25/12/2026: outlet a $30.000 (el precio va en PRECIO_FIJO).
+  'om145aa750': '(OUTLET) AMOLADORA ANGULAR | 750W | 115 mm OMAHA',
 };
 
 // Liquidacion TRUPER/PRETUL: codigos que no estan en RP Sistemas, se venden
@@ -1754,7 +1780,8 @@ function getAllProductos(){
     })
     .map(p => SIN_STOCK.has(claveFoto(p.sku)) ? {...p, stock:0} : p)
     .map(p => CON_STOCK[p.sku] && !p.stock ? {...p, stock:CON_STOCK[p.sku]} : p)
-    .map(p => RENOMBRES[claveFoto(p.sku)] ? {...p, descripcion:RENOMBRES[claveFoto(p.sku)]} : p);
+    .map(p => RENOMBRES[claveFoto(p.sku)] ? {...p, descripcion:RENOMBRES[claveFoto(p.sku)]} : p)
+    .map(p => PRECIO_FIJO[claveFoto(p.sku)] ? {...p, precio:PRECIO_FIJO[claveFoto(p.sku)]} : p);
 }
 
 function pintarNovedades(todos){
