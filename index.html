@@ -1273,7 +1273,7 @@ function textoBuscable(p){
 
 // SKU que pertenecen a Black Series LQ aunque la descripción no lo diga.
 // SKU que forman la subsección "Juegos de tubos" dentro de Taller (lista curada).
-const JGOTUBOS = new Set(['SHL150-9','SHL108-7','OM 443.JBK-108','OM 443.JBK-46','OM 443.JBK-40','OM 471.SHK-216','WDFWST4D21','WDFWMS4D01','WDFWST2D25'].map(x=>x.toLowerCase().replace(/[^a-z0-9]/g,'')));
+const JGOTUBOS = new Set(['SHL150-9','SHL108-7','OM 443.JBK-108','OM 443.JJB-108','OM 443.JBK-46','OM 443.JBK-40','OM 471.SHK-216','WDFWST4D21','WDFWMS4D01','WDFWST2D25'].map(x=>x.toLowerCase().replace(/[^a-z0-9]/g,'')));
 const BLACK_EXTRA = new Set(['RL30-9B','VNL150-9BK','KATL-9BK','BSPACK002-9','MDL1500-9','MDL1050-9','LQI1800-9','NV3L-9','NVL515-9','CCL600-9','SML2000-9','AITL32-9B','BSB1820-9','BSB1840-9'].map(x=>x.toLowerCase().replace(/[^a-z0-9]/g,'')));
 // Productos que van si o si en una seccion, aunque la descripcion diga otra cosa.
 const CAT_FORZADA = {};
@@ -1306,7 +1306,11 @@ const CAT_FORZADA = {};
  // El set Apolo es un juego de jardin: sofa, dos sillas y mesa.
  ['BER55347','Outdoor y camping'],
  // Alejo, 25/12/2026: la pistola de pegamento 4 en 1 es un combo.
- ['WDFWGLS14014','Combos']].forEach(([sku,cat])=>{
+ ['WDFWGLS14014','Combos'],
+ // El juego de 108 Orebro es el JBK-108 de Omaha en version Orebro: va en Taller.
+ ['OM 443.JJB-108','Taller y máquinas de banco'],
+ // El cargador P20S va con las baterias, en Accesorios > Cargadores y baterias.
+ ['WDFWFCP5184','Accesorios y consumibles']].forEach(([sku,cat])=>{
   CAT_FORZADA[sku.toLowerCase().replace(/[^a-z0-9]/g,'')] = cat;
 });
 function categoriaDe(p){
@@ -1667,7 +1671,9 @@ const SIN_STOCK = new Set([
   // cruz KLD, el carro de 4 cajones con gavetero KLD y las desmalezadoras 52cc
   // de Lusqtoff (LD52-7, ingresan el lunes 28) y de KLD. Vuelven cuando una
   // carga las traiga con mas de 5 unidades.
-  'OM 174.LX-4071','KLDNL01','KLD431','LD52-7','KLDDE55'].map(x=>claveFoto(x)));
+  'OM 174.LX-4071','KLDNL01','KLD431','LD52-7','KLDDE55',
+  // La cortadora sensitiva 350 mm KLD. Alejo, 25/12/2026.
+  'KLDCS350PR'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
