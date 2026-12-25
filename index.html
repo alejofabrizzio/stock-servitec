@@ -1304,7 +1304,9 @@ const CAT_FORZADA = {};
  ['WDFWKK1K51','Outdoor y camping'],
  ['WDFWBJ23084','Neumáticos'],
  // El set Apolo es un juego de jardin: sofa, dos sillas y mesa.
- ['BER55347','Outdoor y camping']].forEach(([sku,cat])=>{
+ ['BER55347','Outdoor y camping'],
+ // Alejo, 25/12/2026: la pistola de pegamento 4 en 1 es un combo.
+ ['WDFWGLS14014','Combos']].forEach(([sku,cat])=>{
   CAT_FORZADA[sku.toLowerCase().replace(/[^a-z0-9]/g,'')] = cat;
 });
 function categoriaDe(p){
@@ -1660,7 +1662,12 @@ const SIN_STOCK = new Set([
   'WDFWGA1504',
   // El inflador portatil Omaha y el nivel laser de 6 lineas de KLD: Alejo ya
   // los vendio y RP los sigue contando (2 y 12). Alejo, 15/12/2026.
-  'OM 625.IP-7','KLDNL05'].map(x=>claveFoto(x)));
+  'OM 625.IP-7','KLDNL05',
+  // Alejo, 25/12/2026: la lijadora orbital neumatica Omaha, el nivel laser en
+  // cruz KLD, el carro de 4 cajones con gavetero KLD y las desmalezadoras 52cc
+  // de Lusqtoff (LD52-7, ingresan el lunes 28) y de KLD. Vuelven cuando una
+  // carga las traiga con mas de 5 unidades.
+  'OM 174.LX-4071','KLDNL01','KLD431','LD52-7','KLDDE55'].map(x=>claveFoto(x)));
 // Al reves: unidades que estan en el deposito pero RP Sistemas trae en cero.
 // Sacar de aca en cuanto el stock quede bien cargado en RP.
 const CON_STOCK = {'WDFWCD3B214': 2, 'MDL1300-9': 5};
