@@ -1269,7 +1269,13 @@ async function cargarFotos(){
   }catch(e){ console.warn('No se pudieron leer las fotos:', e); }
 }
 
-function fotoDe(p){ return fotos[claveFoto(p.sku)] || ''; }
+// Fotos reemplazadas: los navegadores guardan las fotos 7 dias (vercel.json), asi
+// que al cambiar una se le sube el numero aca y la bajan de nuevo.
+const FOTO_VER = { 'om440de16hex': 2 };
+function fotoDe(p){
+  const k = claveFoto(p.sku), f = fotos[k] || '';
+  return f && FOTO_VER[k] ? `${f}?v=${FOTO_VER[k]}` : f;
+}
 
 function normalizar(t){
   // los Excel traen espacios duros; se unifican para que las reglas coincidan
