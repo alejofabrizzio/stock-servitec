@@ -1228,12 +1228,15 @@ function subDe(p, seccionNombre){
 const NOVEDADES = [
   // Alejo, 27/12/2026: primero el combo soldadora Omaha y el demoledor HEX16.
   'OM 477.MIGM-140','OM 440.DE-16HEX',
+  // Carga de Lusqtoff del 28/12: altas nuevas, reingresos y reposiciones grandes.
+  'RML1550-8','LTL1.7-7','BSPL32-8B','LD52-7','LC2550B-8KIT','HL1400-7',
+  'AB-375','AB-550','GP255A','LS26-7','CPM150','SETLPA9-8','ACL2TS100',
   // Carga del 22/12: los dos combos WADFOW a bateria 20V, alta nueva (4 u. cada
   // uno). Fotos de los flyers que paso Alejo.
   'WDFWOS2606914','WDFWOS2606924',
   // y los reingresos de Lusqtoff de la misma carga: primero las maquinas.
   'CPCL40-8','LG7500EX','AML2400-9','CSL1200-8','LRL300-8',
-  'CPM150','LLP400-7','MPS-1'];
+  'LLP400-7','MPS-1'];
 
 // Circular de temporada: lo fuerte de jardin, bombas, hidrolavadoras y
 // generadores. Va por SKU, asi que no importa en que seccion este categorizado
@@ -1639,7 +1642,7 @@ const PRODUCTOS_MANUALES = [
   { sku:'KCEAP20P', descripcion:'CORTADORA DE CESPED A EXPLOSION 175 CC AUTOPROPULSADA KONAN', precio:0, stock:20, proveedor:'konan', cat:'Jardín y exterior', consultar:true },
 ];
 // SKU que no se muestran aunque vengan en el Excel (se filtran en cada carga).
-const EXCLUIDOS = new Set(['SLXCO42K','OM 034.EA4',
+const EXCLUIDOS = new Set(['SLXCO42K',
   // Discontinuados: no hay unidades aunque RP Sistemas las siga contando.
   'OM 440.MT-55PLUS','OM 440.RM-26PLUSSPECIAL',
   // La bomba presurizadora: RP cuenta una y no se publica mas.
@@ -1692,7 +1695,7 @@ const SIN_STOCK = new Set([
   // cruz KLD, el carro de 4 cajones con gavetero KLD y las desmalezadoras 52cc
   // de Lusqtoff (LD52-7, ingresan el lunes 28) y de KLD. Vuelven cuando una
   // carga las traiga con mas de 5 unidades.
-  'OM 174.LX-4071','KLDNL01','KLD431','LD52-7','KLDDE55',
+  'OM 174.LX-4071','KLDNL01','KLD431','KLDDE55',
   // La cortadora sensitiva 350 mm KLD. Alejo, 25/12/2026.
   'KLDCS350PR',
   // El rotomartillo 20V Wadfow, la sumergible XKS-500 y el carro multiuso
